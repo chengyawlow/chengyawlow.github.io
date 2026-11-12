@@ -10,7 +10,7 @@ author_profile: true
 <div style="display:flex; align-items:center; margin-bottom:20px;">
   <img src="/images/leah.jpg" width="120" style="margin-right:30px;">
   <div>
-    <b>Lei, Han</b>, Master's Student (Research Track)<br>
+    <b>Lei, Han</b>, Master's Student<br>
     Enrollment: March 2026
   </div>
 </div>
@@ -18,7 +18,7 @@ author_profile: true
 <div style="display:flex; align-items:center; margin-bottom:20px;">
   <img src="/images/sh_oh.jpg" width="120" style="margin-right:30px;">
   <div>
-    <b>Oh, Sunghan</b>, Master's Student (Researach Track)<br>
+    <b>Oh, Sunghan</b>, Master's Student<br>
     Enrollment: March 2026
   </div>
 </div>
@@ -63,22 +63,25 @@ author_profile: true
   </div>
 </div>
 
-+ **Zhang, Ming**, Ph.D. Student (Global AI Track)  
++ **Zhang, Ming**, Ph.D. Student 
   Enrollment: September 2025
 
-+ **Zhang, Jun**, Ph.D. Student (Global AI Track)    
++ **Zhang, Jun**, Ph.D. Student   
   Enrollment: September 2025
 
-+ **Xie, Jin Chi**, Integrated Master's and Ph.D. (Global AI Track)    
++ **Xie, Jin Chi**, Integrated Master's and Ph.D.  
   Enrollment: September 2026
 
-+ **Zhang, Sheng Feng**, Ph.D. Student (Global AI Track)    
++ **Zhang, Sheng Feng**, Ph.D. Student    
   Enrollment: September 2026
 
-+ **Lan, Bin**, Ph.D. Student (Global AI Track)    
++ **Li, Kaichen**, Ph.D. Student    
   Enrollment: September 2026
 
-+ **Hu, Zhao Wei**, Integrated Master's and Ph.D. Student (Global AI Track)    
++ **Lan, Bin**, Ph.D. Student   
+  Enrollment: September 2026
+
++ **Hu, Zhao Wei**, Integrated Master's and Ph.D. Student    
   Enrollment: September 2026
 
 + **Open Positions** - The RAISE Lab welcomes motivated postdoctoral researchers, Ph.D. students, Master’s students, and research interns (Contact: chengyawlow@changwon.ac.kr). Preference will be given to candidates proficient in both Korean and English.

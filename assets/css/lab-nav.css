@@ -13,6 +13,7 @@
     500 clamp(15px, 1.18vw, 21px) / 1.4 "Helvetica Neue",
     Arial,
     sans-serif;
+  -webkit-font-smoothing: antialiased;
   text-shadow: 0 1px 8px #071b1670;
   white-space: nowrap;
 }

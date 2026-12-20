@@ -110,9 +110,9 @@
     position: absolute;
     top: calc(var(--bar-pad) + 52px);
     right: 5vw;
-    width: min(90vw, 340px);
+    width: min(calc(100% - 10vw), 340px);
     max-height: calc(100vh - var(--bar-pad) - 70px);
-    max-height: calc(100dvh - var(--bar-pad) - 70px);
+    max-height: calc(100svh - var(--bar-pad) - 70px);
     overscroll-behavior: contain;
     flex-direction: column;
     align-items: stretch;
@@ -124,7 +124,7 @@
     box-shadow: 0 12px 32px #020e1740;
     font-size: 17px;
   }
-  .lab-bar .menu-toggle[aria-expanded="true"] + .topnav a + a {
+  .lab-bar .topnav :where(a + a) {
     border-top: 1px solid #ffffff24;
   }
   .lab-bar .topnav a[aria-current] {
@@ -132,6 +132,32 @@
   }
   .lab-bar .topnav a:focus-visible {
     outline-offset: -2px;
+  }
+}
+/* Short screens need all nine destinations above the fold, in reading order. */
+@media (max-width: 900px) and (max-height: 520px) {
+  .lab-bar .menu-toggle[aria-expanded="true"] + .topnav {
+    display: grid;
+    width: min(calc(100% - 10vw), 490px);
+    grid-template-columns: repeat(3, 1fr);
+    padding: 8px;
+    font-size: 16px;
+    text-align: center;
+  }
+  .lab-bar .topnav a {
+    padding: clamp(8px, calc(10svh - 21px), 11px) 0;
+    border-top: 0;
+  }
+  .lab-bar .topnav a:nth-child(n + 4) {
+    border-top: 1px solid #ffffff24;
+  }
+}
+@media (max-width: 420px) and (max-height: 520px) {
+  .lab-bar .menu-toggle[aria-expanded="true"] + .topnav {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .lab-bar .topnav a:nth-child(3) {
+    border-top: 1px solid #ffffff24;
   }
 }
 @media (max-width: 359px) {

@@ -1,0 +1,9 @@
+# Add one item per project. The image and list of links are optional.
+- title: Forest-Blossom (Flossom)
+  area: Biodiversity and remote sensing
+  summary: Forest-Blossom explores how remote sensing can help monitor changes in forest biodiversity and guide conservation decisions.
+  image: /assets/earth/pages/canopy.jpg
+  alt: Sunlight filtering through a forest canopy
+  links:
+    - label: Amazon Research Award
+      url: https://www.amazon.science/research-awards/recipients/cheng-yaw-low

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#0b2931">
+    <title>{{ page.title | escape }} · {{ site.title }}</title>
+    <meta name="description" content="{{ page.excerpt | escape }}">
+    <link rel="canonical" href="{{ site.url }}{{ site.baseurl }}{{ page.url }}">
+    <meta property="og:title" content="{{ page.title | escape }} · {{ site.title }}">
+    <meta property="og:description" content="{{ page.excerpt | escape }}">
+    <meta property="og:image" content="{{ site.url }}{{ site.baseurl }}/assets/earth/pages/{{ page.scene }}.jpg">
+    <link rel="icon" href="{{ site.baseurl }}/assets/earth/raise.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/lab.css">
+  </head>
+  <body data-page="{{ page.scene }}">
+    <header>
+      <img class="scene" src="{{ site.baseurl }}/assets/earth/pages/{{ page.scene }}.jpg" alt="" fetchpriority="high">
+      <div class="top">{% include lab-nav.html %}</div>
+      <h1>{{ page.title | escape }}</h1>
+    </header>
+    <nav class="pages" aria-label="Explore the lab">
+      {% for item in site.data.navigation.main %}
+        <a href="{{ site.baseurl }}{{ item.url }}"{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+      {% endfor %}
+    </nav>
+    <main>
+      <article>{{ content }}</article>
+    </main>
+    <footer>
+      <a href="{{ site.baseurl }}/">RAISE Lab · Changwon National University</a>
+      {% if page.scene == 'background' %}
+        <span>Earth imagery courtesy of the <a href="https://eol.jsc.nasa.gov/">Earth Science and Remote Sensing Unit, NASA Johnson Space Center</a></span>
+      {% else %}
+        <span>Landscape imagery from <a href="https://mixkit.co/">Mixkit</a></span>
+      {% endif %}
+    </footer>
+  </body>
+</html>

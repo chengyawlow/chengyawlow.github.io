@@ -286,8 +286,8 @@ dialog div + div {
     font-size: 10px;
   }
   .topnav {
-    font-size: clamp(12px, 3.5vw, 16px);
-    gap: 4.5vw;
+    font-size: clamp(11px, 3.15vw, 16px);
+    gap: 3vw;
   }
   h1 {
     font-size: 15.5vw;

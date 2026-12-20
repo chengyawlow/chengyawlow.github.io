@@ -1,19 +1,13 @@
-# main links links
 main:
-  - title: "Background"
-    url: /background/
-  
-  - title: "Publications"
-    url: /publications/
-
-  - title: "Projects"
-    url: /projects/
-    
-  - title: "Talks"
-    url: /talks/
-
-  - title: "Teaching"
-    url: /teaching/
-
-  - title: "People"
+  - title: People
     url: /people/
+  - title: Publications
+    url: /publications/
+  - title: Projects
+    url: /projects/
+  - title: Background
+    url: /background/
+  - title: Talks
+    url: /talks/
+  - title: Teaching
+    url: /teaching/

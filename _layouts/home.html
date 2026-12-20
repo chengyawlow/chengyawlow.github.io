@@ -39,18 +39,7 @@
           <source src="{{ site.baseurl }}/assets/earth/journey.mp4" type="video/mp4" />
         </video>
         <canvas aria-hidden="true"></canvas>
-        <header>
-          <a class="brand" href="{{ site.baseurl }}/"
-            ><strong>RAISE</strong><span>Lab</span><small>Changwon National<br />University</small></a
-          >
-          <nav class="topnav" aria-label="Main">
-            <a href="#about">About</a>
-            <a href="{{ site.baseurl }}/people/">People</a>
-            <a href="{{ site.baseurl }}/publications/">Publications</a>
-            <a href="#news">News</a>
-            <a href="mailto:{{ site.author.email }}">Contact</a>
-          </nav>
-        </header>
+        <header>{% include lab-nav.html %}</header>
         <div class="welcome">
           <h1><span>Welcome to</span> RAISE Lab</h1>
           <p>Responsible AI for Sustainability &amp; Equity</p>
@@ -153,9 +142,9 @@
     </main>
     <footer>
       <nav aria-label="Explore the lab">
-        {% for item in site.data.navigation.main %} {% if item.url != '/projects/' %}
+        {% for item in site.data.navigation.main %}
         <a href="{{ site.baseurl }}{{ item.url }}">{{ item.title }}</a>
-        {% endif %} {% endfor %}
+        {% endfor %}
         <a href="{{ site.baseurl }}/sitemap/">Sitemap</a>
         <a href="{{ site.baseurl }}/feed.xml">Feed</a>
       </nav>

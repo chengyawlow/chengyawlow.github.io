@@ -1,0 +1,27 @@
+---
+layout: lab
+title: Projects
+permalink: /projects/
+scene: projects
+excerpt: Research projects in responsible AI and sustainability at RAISE Lab.
+---
+
+{% for project in site.data.projects %}
+<section class="project">
+  {% if project.image %}
+    <img src="{{ site.baseurl }}{{ project.image }}" alt="{{ project.alt | escape }}" loading="lazy">
+  {% endif %}
+  <div>
+    <span class="label">{{ project.area | escape }}</span>
+    <h2>{{ project.title | escape }}</h2>
+    <p>{{ project.summary | escape }}</p>
+    {% if project.links %}
+      <div class="links">
+        {% for link in project.links %}
+          <a href="{{ link.url | escape }}">{{ link.label | escape }} ↗</a>
+        {% endfor %}
+      </div>
+    {% endif %}
+  </div>
+</section>
+{% endfor %}

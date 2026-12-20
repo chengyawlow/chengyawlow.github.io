@@ -1,67 +1,58 @@
 ---
-layout: archive
+layout: lab
 title: "Teaching"
 permalink: /teaching/
-author_profile: true
+scene: teaching
+excerpt: "Undergraduate and graduate courses at Changwon National University."
+semesters:
+  - year: 2026
+    term: 2
+    courses:
+      - level: Undergraduate
+        name: "Probability and Statistics"
+        korean: 확률통계
+      - level: Graduate
+        name: "Computer Vision"
+        korean: 컴퓨터비전
+  - year: 2026
+    term: 1
+    courses:
+      - level: Undergraduate
+        name: "Introduction to Artificial Intelligence for Science & Engineering"
+        korean: 자연공학계열을위한인공지능입문
+      - level: Undergraduate
+        name: "Understanding Machine Learning"
+        korean: 머신러닝이해
+      - level: Graduate
+        name: "Deep Learning"
+        korean: 딥러닝
+  - year: 2025
+    term: 2
+    courses:
+      - level: Undergraduate
+        name: "Introduction to Artificial Intelligence"
+        korean: 인공지능입문
+      - level: Graduate
+        name: "AI-Based Behavior Analysis"
+        korean: 인공지능기반행동분석론
+      - level: Graduate
+        name: "Anomaly Behavior Detection and Applications"
+        korean: 이상행동탐지및응용
 ---
 
-<!--
-Education
-======
-* B.S. in GitHub, GitHub University, 2012
-* M.S. in Jekyll, GitHub University, 2014
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-
-Work experience
-======
-* Summer 2015: Research Assistant
-  * Github University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-
-* Fall 2015: Research Assistant
-  * Github University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
-
-Publications
-======
-  <ul>{% for post in site.publications %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks %}
-    {% include archive-single-talk-cv.html %}
-  {% endfor %}</ul>
-
-  Service and leadership
-======
-* Currently signed in to 43 different slack teams
-
--->
-
-+ **Semester 2, 2026**
-  + [ Undergraduate ] Probability and Statistics 확률통계 
-  + [ Graduate ] Computer Vision 컴퓨터비전 
-
-+ **Semester 1, 2026**
-  + [ Undergraduate ] Introduction to Artificial Intelligence for Science & Engineering 자연공학계열을위한인공지능입문 
-  + [ Undergraduate ] Understanding Machine Learning 머신러닝이해
-  + [ Graduate ] Deep Learning 딥러닝 
-       
-+ **Semester 2, 2025**
-  + [ Undergradute ] Introduction to Artificial Intelligence 인공지능입문
-  + [ Graduate ] AI-Based Behavior Analysis 인공지능기반행동분석론 
-  + [ Graduate ] Anomaly Behavior Detection and Applications 이상행동탐지및응용 
-
+{% for semester in page.semesters %}
+<div class="entry semester">
+  <h2 class="label">{{ semester.year }}<small>Semester {{ semester.term }}</small></h2>
+  <div>
+    {% for course in semester.courses %}
+    <div class="course">
+      <span>{{ course.level }}</span>
+      <div>
+        <h3>{{ course.name | escape }}</h3>
+        <p lang="ko">{{ course.korean }}</p>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+{% endfor %}

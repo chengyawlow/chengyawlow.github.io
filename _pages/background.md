@@ -1,23 +1,17 @@
 ---
-layout: archive
+layout: lab
 title: "Academic Background"
 permalink: /background/
-author_profile: true
+scene: background
+excerpt: "Education, employment and awards of Cheng-Yaw Low."
 ---
+
+## {{ site.author.name }}
 
 + **Ph.D. in Electrical and Electronic Engineering**, Yonsei University, Republic of Korea
   + Dissertation Title: Stacking-based Deep Neural Networks for Pattern Classification
   + Advisor: Prof. Andrew Beng Jin Teoh
     
-<!--  
-+ **Master in Science (Computer Science)**, Multimedia University, Malaysia
-  + Thesis Title: Offline Handwritten Signature Watermarking for Digital Document Authentication
-  + Advisor: Prof. Andrew Beng Jin Teoh
- 
-+ **Bachelor of Information Technology (Computer Science)**, Multimedia University, Malaysia
-  + Thesis Title: Geographic Information System for Flood Forecasting
-  + Advisor: Prof. Meng Chew Leow
--->
 
 <details>
 <summary><strong>Prior to Ph.D.</strong></summary>
@@ -42,10 +36,7 @@ author_profile: true
 
 </details>
 
-<div style="height:20px;">&#8203;</div>
-
-
-# Employment History
+## Employment History
 + Sep. 2025 ~ Present   : **Assistant Professor**, Department of AI Engineering, Changwon National University, Republic of Korea
 + Jan. 2025 ~ Aug. 2025 : **Researcher**, Max Planck Institute for Security and Privacy (MPI-SP), Germany
 + Mar. 2022 ~ Dec. 2024 : **Research Associate** (Senior Researcher), Institute for Basic Science, Republic of Korea
@@ -77,9 +68,7 @@ author_profile: true
 
 </details>
 
-<div style="height:20px;">&#8203;</div>
-
-# Awards 
+## Awards
 
 + Winning Team (Team Name: CWNU AIX), 
   <a href="https://cv4e.netlify.app/papers/" target="_blank" rel="noopener noreferrer">
@@ -103,4 +92,3 @@ author_profile: true
   </a>
 + Korean Research Fellowship Brain Pool (2019-2022), National Research Foundation of Korea, Republic of Korea
 + Global Leader Fellowship (2014-2018), Yonsei University, Republic of Korea
-

@@ -19,6 +19,8 @@
     />
     <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/home.css" />
     <script defer src="{{ site.baseurl }}/assets/js/home.js"></script>
+    <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/lab-nav.css">
+    <script defer src="{{ site.baseurl }}/assets/js/lab-nav.js"></script>
   </head>
   <body>
     <main>
@@ -39,7 +41,7 @@
           <source src="{{ site.baseurl }}/assets/earth/journey.mp4" type="video/mp4" />
         </video>
         <canvas aria-hidden="true"></canvas>
-        <header>{% include lab-nav.html %}</header>
+        <header class="lab-bar">{% include lab-nav.html %}</header>
         <div class="welcome">
           <h1><span>Welcome to</span> RAISE Lab</h1>
           <p>Responsible AI for Sustainability &amp; Equity</p>
@@ -141,10 +143,7 @@
       </div>
     </main>
     <footer>
-      <nav aria-label="Explore the lab">
-        {% for item in site.data.navigation.main %}
-        <a href="{{ site.baseurl }}{{ item.url }}">{{ item.title }}</a>
-        {% endfor %}
+      <nav aria-label="Site resources">
         <a href="{{ site.baseurl }}/sitemap/">Sitemap</a>
         <a href="{{ site.baseurl }}/feed.xml">Feed</a>
       </nav>

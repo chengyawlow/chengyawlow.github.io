@@ -39,35 +39,3 @@
 @import "vendor/font-awesome/brands";
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
-
-/* RAIN logo in the masthead (right side) */
-/* Allow absolute positioning inside masthead */
-.masthead {
-  position: relative;
-}
-
-/* Put logo at top-right of header bar */
-.masthead__logo {
-  position: absolute;
-  right: 16px;
-  top: 50%;
-  transform: translateY(-50%);
-  display: flex;
-  align-items: center;
-  z-index: 5;
-}
-
-.masthead__logo img {
-  height: 56px;
-  width: auto;
-}
-
-/* Make space so menu text doesn't run under the logo */
-.greedy-nav {
-  padding-right: 160px; /* adjust if your logo is wider */
-}
-
-@media (max-width: 768px) {
-  .masthead__logo img { height: 32px; }
-  .greedy-nav { padding-right: 110px; }
-}

@@ -79,50 +79,6 @@ body[data-page="talks"] {
 body[data-page="teaching"] {
   --pos: 50% 22%;
 }
-.top {
-  position: absolute;
-  top: 0;
-  display: flex;
-  padding: clamp(25px, 4.7vh, 60px) 4.5vw;
-  width: 100%;
-  align-items: center;
-  justify-content: space-between;
-}
-.brand {
-  display: flex;
-  align-items: center;
-  white-space: nowrap;
-  font-size: clamp(25px, 2.2vw, 38px);
-  letter-spacing: -0.055em;
-  line-height: 1;
-}
-.brand span {
-  margin-left: 0.23em;
-}
-.brand small {
-  font-size: clamp(11px, 0.94vw, 16px);
-  letter-spacing: 0.009em;
-  line-height: 1.3;
-  border-left: 1px solid #ffffff80;
-  padding-left: 1.4em;
-  margin-left: 1.4em;
-}
-nav {
-  display: flex;
-  font-weight: 500;
-  align-items: center;
-  gap: clamp(22px, 3.1vw, 66px);
-  font-size: clamp(15px, 1.21vw, 21px);
-}
-nav a,
-header a {
-  color: inherit;
-  text-decoration: none;
-}
-header nav a:hover {
-  text-decoration: underline;
-  text-underline-offset: 6px;
-}
 h1 {
   font: normal clamp(60px, 6.25vw, 120px) / 1 var(--serif);
   letter-spacing: -0.046em;
@@ -130,22 +86,6 @@ h1 {
   text-shadow: 0 2px 16px #02152366;
   text-align: center;
   text-wrap: balance;
-}
-.pages {
-  justify-content: center;
-  font-size: 15px;
-  gap: 4vw;
-  border-bottom: 1px solid var(--line);
-  color: #476563;
-}
-.pages a {
-  padding: 21px 0 18px;
-  border-bottom: 3px solid transparent;
-}
-.pages a:hover,
-.pages a[aria-current] {
-  border-color: var(--teal);
-  color: var(--teal);
 }
 article,
 footer {
@@ -374,9 +314,6 @@ footer {
   }
 }
 @media (max-width: 880px) {
-  .brand small {
-    display: none;
-  }
   .links {
     grid-column: 1/-1;
     display: flex;
@@ -397,36 +334,13 @@ footer {
   body {
     font-size: 16px;
   }
-  .top {
-    flex-direction: column;
-    gap: 18px;
-    padding: 29px 2vw 0;
-  }
-  .brand small {
-    display: block;
-    font-size: 10px;
-  }
-  .top nav {
-    font-size: clamp(11px, 3.15vw, 16px);
-    gap: 3vw;
-  }
   header {
     height: 276px;
   }
   h1 {
     font-size: clamp(36px, 10vw, 60px);
-    margin: 74px 0 0;
+    margin: 42px 0 0;
     padding: 0 3vw;
-  }
-  .pages {
-    gap: 0;
-    justify-content: space-between;
-    padding: 0 4vw;
-    font-size: clamp(12px, 3vw, 16px);
-  }
-  .pages a {
-    padding: 15px 0 13px;
-    border-bottom-width: 2px;
   }
   article,
   footer {
@@ -487,22 +401,6 @@ footer {
   }
 }
 
-@media (max-width: 389px) {
-  .pages {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    text-align: center;
-    font-size: 13px;
-  }
-  .pages a {
-    padding: 11px 0;
-  }
-}
-@media (max-width: 365px) {
-  .top nav {
-    gap: 2.35vw;
-  }
-}
 .project {
   display: grid;
   grid-template-columns: 1fr 1.1fr;

@@ -12,18 +12,15 @@
     <meta property="og:image" content="{{ site.url }}{{ site.baseurl }}/assets/earth/pages/{{ page.scene }}.jpg">
     <link rel="icon" href="{{ site.baseurl }}/assets/earth/raise.svg" type="image/svg+xml">
     <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/lab.css">
+    <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/lab-nav.css">
+    <script defer src="{{ site.baseurl }}/assets/js/lab-nav.js"></script>
   </head>
   <body data-page="{{ page.scene }}">
     <header>
       <img class="scene" src="{{ site.baseurl }}/assets/earth/pages/{{ page.scene }}.jpg" alt="" fetchpriority="high">
-      <div class="top">{% include lab-nav.html %}</div>
+      <div class="lab-bar">{% include lab-nav.html %}</div>
       <h1>{{ page.title | escape }}</h1>
     </header>
-    <nav class="pages" aria-label="Explore the lab">
-      {% for item in site.data.navigation.main %}
-        <a href="{{ site.baseurl }}{{ item.url }}"{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
-      {% endfor %}
-    </nav>
     <main>
       <article>{{ content }}</article>
     </main>

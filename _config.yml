@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "RAISE Lab" # "Cheng Yaw, Low / Home"
 title_separator          : "-"
 name                     : &name "Cheng-Yaw Low 류정열"
-description              : &description "personal description"
+description              : &description "RAISE Lab at Changwon National University. Responsible AI for Sustainability & Equity."
 url                      : "https://chengyawlow.github.io" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "chengyawlow/chengyawlow.github.io"
@@ -84,7 +84,7 @@ author:
   name             : "Cheng-Yaw Low"
   avatar           : "Cheng.png"
   bio              : "RAISE Lab | 책임 인공지능 연구실 | 4(EON)관 301호" # "Data Science for Humanity, Max Planck Institute for Security and Privacy (MPI-SP)"
-  affiliation      : "Department of AI Convergence Engineering, Changwon National University</a>"
+  affiliation      : "Department of AI Convergence Engineering, Changwon National University"
   location         : Republic of Korea # "https://maps.app.goo.gl/gfSXiZdwhs6n1s958"
   pubmed           :  # "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : "https://scholar.google.com/citations?user=NgRN_6kAAAAJ&hl=en"
@@ -147,7 +147,43 @@ exclude:
   - package.json
   - tmp
   - vendor
-  - 404.md
+  # Keep the original AcademicPages samples in the repository only.
+  - _pages/about_backup.md
+  - _pages/people_archive.md
+  - _pages/archive-layout-with-content.md
+  - _pages/category-archive.html
+  - _pages/collection-archive.html
+  - _pages/cv.md
+  - _pages/markdown.md
+  - _pages/non-menu-page.md
+  - _pages/page-archive.html
+  - _pages/portfolio.html
+  - _pages/tag-archive.html
+  - _pages/talkmap.html
+  - _pages/year-archive.html
+  - markdown_generator
+  - talkmap
+  - talkmap.ipynb
+  - talkmap.py
+  - _posts/2012-08-14-blog-post-1.md
+  - _posts/2013-08-14-blog-post-2.md
+  - _posts/2014-08-14-blog-post-3.md
+  - _posts/2015-08-14-blog-post-4.md
+  - _posts/2199-01-01-future-post.md
+  - _portfolio/portfolio-1.md
+  - _portfolio/portfolio-2.html
+  - _publications/2009-10-01-paper-title-number-1.md
+  - _publications/2010-10-01-paper-title-number-2.md
+  - _publications/2015-10-01-paper-title-number-3.md
+  - _talks/2012-03-01-talk-1.md
+  - _talks/2013-03-01-tutorial-1.md
+  - _talks/2014-02-01-talk-2.md
+  - _talks/2014-03-01-talk-3.md
+  - _teaching/2014-spring-teaching-1.md
+  - _teaching/2015-spring-teaching-2.md
+  - files/paper1.pdf
+  - files/paper2.pdf
+  - files/paper3.pdf
 keep_files:
   - .git
   - .svn
@@ -265,14 +301,12 @@ plugins:
   - jekyll-paginate
   - jekyll-sitemap
   - jekyll-gist
-  - jekyll-feed
   - jekyll-redirect-from
 # mimic GitHub Pages with --safe
 whitelist:
   - jekyll-paginate
   - jekyll-sitemap
   - jekyll-gist
-  - jekyll-feed
   - jemoji
 
 

@@ -16,39 +16,23 @@ The **RAISE Lab** is led by Cheng-Yaw Low, Assistant Professor in the Department
 + **Emerging Directions:** <u>Ecological AI</u> for biodiversity conservation and environmental monitoring; <u>geospatial AI</u> for spatiotemporal modeling and Earth observation; <u>maritime AI</u> for maritime security using remote sensing and multimodal perception; <u>responsible AI</u> learning frameworks (FATE principles with robustness) for real-world deployment.
 
 ## News
-+ **Sep. 09, 2026**: Presented our work at ECCV 2026 in Malmö, Sweden
-  - Paper Title: [Dual-Margin Embedding for Fine-Grained Long-Tailed Plant Taxonomy](https://link.springer.com/chapter/10.1007/978-3-032-37196-6_29)
-+ **Sep. 08, 2026**: Recognized as one of the winning teams (CWNU AIX) in the [Computer Vision for Ecology (CV4E) Challenge](https://cv4e-workshop.github.io/) at ECCV 2026 in Malmö, Sweden
-+ **Sep. 07, 2026**: Delivered an Invited Talk at Max Planck Institute for Security and Privacy (MPI-SP), Germany
-+ **June 18, 2026**: Our work has been accepted to ECCV 2026.
-  - Paper Title: Dual-Margin Embedding for Fine-Grained Long-Tailed Plant Taxonomy
-+ **June 17, 2026**: Serving as Guest Editor for two MDPI Special Issues.
-  - **Applied Sciences**: [Emerging Trends and Applications in Computer Vision](https://www.mdpi.com/journal/applsci/special_issues/HQ9GNFKJ66)
-    - SCIE & Scopus Indexed / JCR Impact Factor: 2.9 (2025)  
-  - **Technologies**: [Advanced Technologies in Computer Vision and Applications](https://www.mdpi.com/journal/technologies/special_issues/K1W5M12796)
-    - Web of Science ESCI & Scopus Indexed / JCR Impact Factor: 5.2 (2025)  
-+ **May 27-29, 2026**: Delivered an Invited Talk at University of Nottingham Ningbo China.
-+ **May 01, 2026**: Our work has been accepted to ICML 2026.
-  - Paper Title: Textual Supervision Enhances Geospatial Representations in Vision-Language Models
-+ **Apr. 13, 2026**: [Co-organizing Global South Machine Learning ICML 2026 Workshop](https://sites.google.com/view/globalsouthml-icml-26/)
-   - 📆 July 9, 2026 / ⏰ 8:00 AM–5:00 PM /📍 Seoul, South Korea.
-+ **Jan. 26, 2026**: [Recipeint of the 3MT People’s Choice Award, AAAI 2026 (Empowering Global South AI)](https://www.linkedin.com/feed/update/urn:li:activity:7421112370170839040/). 
-+ **Jan. 20–27, 2026**: I will be attending the AAAI 2026 in Singapore. I look forward to connecting with researchers and AI practitioners. Please feel free to reach out at chengyawlow@changwon.ac.kr
-+ **Sep. 01, 2025**: Established the RAISE Lab (책임 인공지능 연구실)
-+ **Sep. 01, 2025**: Joined Deparment of AI Convergence Engineering, Changwon National University, South Korea, as an Assistant Professor.
-+ **July 31, 2025**: Our conference article has been accepted by the 2025 International Conference on Information Technology for Social Good, Antwerp, Belgium.
-  - Paper Title: [Open-Set Classification for Rare and Unknown Urban Tree Taxa](https://dl.acm.org/doi/full/10.1145/3748699.3749787)
-+ **July 4, 2025**: Delivered a Guest Lecture on Responsible AI Ruhr University Bochum (RUB), Germany.
-+ **Mar. 27, 2025**: Awarded the Amazon Research Award (ARA) – Fall 2024 Cycle (Sustainability)
-+ **Mar. 14, 2025**: Our journal article has been accepted by the Information Fusion (SCIE, IF 14.8).
-  - Paper Title: [Second FRCSyn-onGoing: Winning Solutions and Post-Challenge Analysis to Improve Face Recognition with Synthetic Data](https://www.sciencedirect.com/science/article/pii/S1566253525001721)
+
+<ul>
+{% for item in site.data.news %}
+  <li id="news-{{ item.id }}">
+    <strong>{{ item.date | date: "%b %d" }}{% if item.end_day %}–{{ item.end_day }}{% endif %}, {{ item.date | date: "%Y" }}</strong>:
+    {{ item.title | markdownify | remove: '<p>' | remove: '</p>' | strip }}
+    {% if item.details %}{{ item.details | markdownify }}{% endif %}
+  </li>
+{% endfor %}
+</ul>
 
 <details>
-<summary><strong>Prior to 2024</strong></summary>
+<summary><strong>2024 and earlier</strong></summary>
 
 <ul>
   <li>
-    <strong>Nov. 22, 2024</strong>: Joining the Max Planck Institute for Security and Privacy (MPI-SPI), Germany, starting February 2025.
+    <strong>Nov. 22, 2024</strong>: Announced plans to join the Max Planck Institute for Security and Privacy (MPI-SP) in Germany in 2025.
   </li>
 
   <li>
@@ -70,7 +54,7 @@ The **RAISE Lab** is led by Cheng-Yaw Low, Assistant Professor in the Department
   <li>
     <strong>June 18, 2024</strong>: Attending the CVPR 2024 for an oral presentation.<br>
     Paper Title:
-    <a href="https://openaccess.thecvf.com/content/WACV2024W/FRCSyn/papers/Melzi_FRCSyn_Challenge_at_WACV_2024_Face_Recognition_Challenge_in_the_WACVW_2024_paper.pdf">Face Recognition Challenge in the Era of Synthetic Data</a>
+    <a href="https://openaccess.thecvf.com/content/CVPR2024W/FRCSyn/papers/Deandres-Tame_Second_Edition_FRCSyn_Challenge_at_CVPR_2024_Face_Recognition_Challenge_CVPRW_2024_paper.pdf">Face Recognition Challenge in the Era of Synthetic Data</a>
   </li>
 
   <li>

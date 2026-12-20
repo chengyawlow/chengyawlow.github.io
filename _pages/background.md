@@ -3,6 +3,9 @@ layout: lab
 title: "Academic Background"
 permalink: /background/
 scene: background
+redirect_from:
+  - /cv/
+  - /resume
 excerpt: "Education, employment and awards of Cheng-Yaw Low."
 ---
 
@@ -37,13 +40,13 @@ excerpt: "Education, employment and awards of Cheng-Yaw Low."
 </details>
 
 ## Employment History
-+ Sep. 2025 ~ Present   : **Assistant Professor**, Department of AI Engineering, Changwon National University, Republic of Korea
++ Sep. 2025 ~ Present   : **Assistant Professor**, {{ site.author.affiliation }}, Republic of Korea
 + Jan. 2025 ~ Aug. 2025 : **Researcher**, Max Planck Institute for Security and Privacy (MPI-SP), Germany
 + Mar. 2022 ~ Dec. 2024 : **Research Associate** (Senior Researcher), Institute for Basic Science, Republic of Korea
 + Nov. 2019 ~ Feb. 2022 : **Postdoctoral Researcher**, Yonsei University, Republic of Korea
 
 <details>
-<summary><strong>Prior to 2019</strong></summary>
+<summary><strong>Earlier positions</strong></summary>
 
 <ul>
   <li>
@@ -71,7 +74,7 @@ excerpt: "Education, employment and awards of Cheng-Yaw Low."
 ## Awards
 
 + Winning Team (Team Name: CWNU AIX), 
-  <a href="https://cv4e.netlify.app/papers/" target="_blank" rel="noopener noreferrer">
+  <a href="https://cv4e-workshop.github.io/competition.html" target="_blank" rel="noopener noreferrer">
     Computer Vision for Ecology Challenge, ECCV 2026
   </a>
 + Recipient of the 3MT People’s Choice Award,

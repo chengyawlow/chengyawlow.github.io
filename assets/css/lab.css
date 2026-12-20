@@ -188,10 +188,14 @@ summary {
 }
 .members {
   display: grid;
+  margin: 0;
   grid-template-columns: repeat(3, 1fr);
   gap: 32px 2.3vw;
   font-size: 15px;
   color: #395554;
+}
+.members > li {
+  margin: 0;
 }
 .members b {
   display: block;
@@ -235,6 +239,22 @@ summary {
   border-top: 1px solid var(--line);
   padding: 32px 0;
   gap: 14px;
+}
+.site-index {
+  grid-template-columns: minmax(180px, 26%) 1fr;
+  align-items: baseline;
+}
+.site-index .links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  margin-left: 0;
+}
+.entry.site-index p {
+  margin: 0;
+}
+.site-index h2 a {
+  color: var(--teal);
 }
 .entry .label {
   font: normal 34px/1.12 var(--serif);

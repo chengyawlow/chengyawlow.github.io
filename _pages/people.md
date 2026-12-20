@@ -6,11 +6,11 @@ scene: people
 excerpt: "Meet the lab director, students and research mentors at RAISE Lab."
 members:
   - name: "Lei, Han"
-    role: "Master's Student"
+    role: "Master’s Student"
     enrolled: March 2026
     photo: leah.jpg
   - name: "Oh, Sunghan"
-    role: "Master's Student"
+    role: "Master’s Student"
     enrolled: March 2026
     photo: sh_oh.jpg
   - name: "Lee, Jiyoon"
@@ -21,7 +21,7 @@ members:
     role: "Undergraduate Student"
     enrolled: March 2026
     photo: shah.jpg
-  - name: "Won,Hwalhwal"
+  - name: "Won, Hwalhwal"
     role: "Undergraduate Student"
     enrolled: June 2026
     photo: won-hwalhwal.jpg
@@ -40,7 +40,7 @@ members:
     role: "Ph.D. Student"
     enrolled: September 2025
   - name: "Xie, Jin Chi"
-    role: "Integrated Master’s and Ph.D."
+    role: "Integrated Master’s and Ph.D. Student"
     enrolled: September 2026
   - name: "Zhang, Sheng Feng"
     role: "Ph.D. Student"
@@ -67,43 +67,42 @@ members:
   </div>
   <div class="links">
     <a href="{{ site.baseurl }}/background/">Academic background</a>
-    <a href="{{ site.author.googlescholar }}">Google Scholar ↗</a>
+    <a href="{{ site.author.googlescholar | escape }}">Google Scholar ↗</a>
     <a href="mailto:{{ site.author.email }}">Email ↗</a>
   </div>
 </div>
 
 ## Students & Lab Members
 
-<div class="members">
+<ul class="members" role="list">
   {% for member in page.members %}
   {% if member.photo %}
-  <div class="person">
+  <li class="person">
     <img src="{{ site.baseurl }}/images/{{ member.photo }}" alt="{{ member.name | escape }}" loading="lazy">
     <div>
-      <b>{{ member.name | escape }}</b>{{ member.role | escape }}
+      <b>{{ member.name | escape }}</b> {{ member.role | escape }}
       <small>Enrolled {{ member.enrolled }}</small>
     </div>
-  </div>
+  </li>
   {% endif %}
   {% endfor %}
-</div>
-<div class="members more">
+</ul>
+<ul class="members more" role="list">
   {% for member in page.members %}
   {% unless member.photo %}
-  <div>
-    <b>{{ member.name | escape }}</b>{{ member.role | escape }}
+  <li>
+    <b>{{ member.name | escape }}</b> {{ member.role | escape }}
     <small>Enrolled {{ member.enrolled }}</small>
-  </div>
+  </li>
   {% endunless %}
   {% endfor %}
-</div>
+</ul>
 
 ## Open Positions
 
 The RAISE Lab welcomes motivated postdoctoral researchers, Ph.D. students, Master’s students, and research interns. Preference will be given to candidates proficient in both Korean and English. Contact [{{ site.author.email }}](mailto:{{ site.author.email }}).
 
 ## Research Mentors
-
 
 + [**Prof. Meeyoung Cha 차미영**](https://www.mpi-sp.org/cha) &nbsp; • &nbsp; Scientific Director &nbsp; • &nbsp; Max Planck Institute for Security and Privacy (MPI-SP), Germany
 

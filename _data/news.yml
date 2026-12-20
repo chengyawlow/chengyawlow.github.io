@@ -1,0 +1,99 @@
+# Most recent first. Keep each id stable for the homepage and Atom feed.
+- id: eccv-presentation
+  date: "2026-09-09"
+  title: >-
+    Presented our work at ECCV 2026 in Malmö, Sweden
+  details: |
+    - Paper Title: [Dual-Margin Embedding for Fine-Grained Long-Tailed Plant Taxonomy](https://link.springer.com/chapter/10.1007/978-3-032-37196-6_29)
+
+- id: ecology-challenge
+  date: "2026-09-08"
+  title: >-
+    Recognized as one of the winning teams (CWNU AIX) in the [Computer Vision for Ecology (CV4E) Challenge](https://cv4e-workshop.github.io/competition.html) at ECCV 2026 in Malmö, Sweden
+
+- id: mpi-talk
+  date: "2026-09-07"
+  title: >-
+    Delivered an Invited Talk at Max Planck Institute for Security and Privacy (MPI-SP), Germany
+
+- id: eccv-acceptance
+  date: "2026-06-18"
+  title: >-
+    Our work has been accepted to ECCV 2026.
+  details: |
+    - Paper Title: Dual-Margin Embedding for Fine-Grained Long-Tailed Plant Taxonomy
+
+- id: guest-editor
+  date: "2026-06-17"
+  title: >-
+    Serving as Guest Editor for two MDPI Special Issues.
+  details: |
+    - **Applied Sciences**: [Emerging Trends and Applications in Computer Vision](https://www.mdpi.com/journal/applsci/special_issues/HQ9GNFKJ66)
+      - SCIE & Scopus Indexed / JCR Impact Factor: 2.9 (2025)
+    - **Technologies**: [Advanced Technologies in Computer Vision and Applications](https://www.mdpi.com/journal/technologies/special_issues/K1W5M12796)
+      - Web of Science ESCI & Scopus Indexed / JCR Impact Factor: 5.2 (2025)
+
+- id: nottingham-talk
+  date: "2026-05-27"
+  end_day: 29
+  title: >-
+    Delivered an Invited Talk at University of Nottingham Ningbo China.
+
+- id: icml-acceptance
+  date: "2026-05-01"
+  title: >-
+    Our work has been accepted to ICML 2026.
+  details: |
+    - Paper Title: Textual Supervision Enhances Geospatial Representations in Vision-Language Models
+
+- id: global-south-workshop
+  date: "2026-04-13"
+  title: >-
+    [Co-organizing Global South Machine Learning ICML 2026 Workshop](https://sites.google.com/view/globalsouthml-icml-26/)
+  details: |
+    - 📆 July 9, 2026 / ⏰ 8:00 AM–5:00 PM /📍 Seoul, South Korea.
+
+- id: aaai-award
+  date: "2026-01-26"
+  title: >-
+    [Recipient of the 3MT People’s Choice Award, AAAI 2026 (Empowering Global South AI)](https://www.linkedin.com/feed/update/urn:li:activity:7421112370170839040/).
+
+- id: aaai-singapore
+  date: "2026-01-20"
+  end_day: 27
+  title: >-
+    Announced plans to attend AAAI 2026 in Singapore and invited researchers and AI practitioners to [get in touch](mailto:chengyawlow@changwon.ac.kr).
+
+- id: lab-opening
+  date: "2025-09-01"
+  title: >-
+    Established the RAISE Lab (책임 인공지능 연구실)
+
+- id: faculty-appointment
+  date: "2025-09-01"
+  title: >-
+    Joined the Department of AI Convergence Engineering, Changwon National University, South Korea, as an Assistant Professor.
+
+- id: goodit
+  date: "2025-07-31"
+  title: >-
+    Our conference article has been accepted by the 2025 International Conference on Information Technology for Social Good, Antwerp, Belgium.
+  details: |
+    - Paper Title: [Open-Set Classification for Rare and Unknown Urban Tree Taxa](https://dl.acm.org/doi/full/10.1145/3748699.3749787)
+
+- id: rub-lecture
+  date: "2025-07-04"
+  title: >-
+    Delivered a Guest Lecture on Responsible AI at Ruhr University Bochum (RUB), Germany.
+
+- id: amazon-award
+  date: "2025-03-27"
+  title: >-
+    Awarded the Amazon Research Award (ARA) – Fall 2024 Cycle (Sustainability)
+
+- id: information-fusion
+  date: "2025-03-14"
+  title: >-
+    Our journal article has been accepted by the Information Fusion (SCIE, IF 14.8).
+  details: |
+    - Paper Title: [Second FRCSyn-onGoing: Winning Solutions and Post-Challenge Analysis to Improve Face Recognition with Synthetic Data](https://www.sciencedirect.com/science/article/pii/S1566253525001721)

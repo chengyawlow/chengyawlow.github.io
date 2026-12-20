@@ -1,37 +1,27 @@
 ---
-layout: archive
-title: "Sitemap"
+layout: lab
+title: Sitemap
 permalink: /sitemap/
-author_profile: true
+scene: people
+excerpt: "Explore RAISE Lab, our people, research, talks and teaching."
 ---
 
-{% include base_path %}
-
-A list of all the posts and pages found on the site. For you robots out there is an [XML version]({{ base_path }}/sitemap.xml) available for digesting as well.
-
-<h2>Pages</h2>
-{% for post in site.pages %}
-  {% include archive-single.html %}
+<div class="entry site-index">
+  <h2><a href="{{ site.baseurl }}/">Home</a></h2>
+  <div class="links">
+    <a href="{{ site.baseurl }}/#about">About RAISE Lab</a>
+    <a href="{{ site.baseurl }}/#news">News</a>
+    <a href="{{ site.baseurl }}/feed.xml">News feed (Atom)</a>
+  </div>
+</div>
+{% for item in site.data.navigation.main %}
+{% assign section = site.pages | where: 'url', item.url | first %}
+<div class="entry site-index">
+  <h2><a href="{{ site.baseurl }}{{ item.url }}">{{ item.title }}</a></h2>
+  <p>{{ section.excerpt | escape }}</p>
+</div>
 {% endfor %}
-
-<h2>Posts</h2>
-{% for post in site.posts %}
-  {% include archive-single.html %}
-{% endfor %}
-
-{% capture written_label %}'None'{% endcapture %}
-
-{% for collection in site.collections %}
-{% unless collection.output == false or collection.label == "posts" %}
-  {% capture label %}{{ collection.label }}{% endcapture %}
-  {% if label != written_label %}
-  <h2>{{ label }}</h2>
-  {% capture written_label %}{{ label }}{% endcapture %}
-  {% endif %}
-{% endunless %}
-{% for post in collection.docs %}
-  {% unless collection.output == false or collection.label == "posts" %}
-  {% include archive-single.html %}
-  {% endunless %}
-{% endfor %}
-{% endfor %}
+<div class="entry site-index">
+  <h2>Contact</h2>
+  <p><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></p>
+</div>

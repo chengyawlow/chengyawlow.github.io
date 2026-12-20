@@ -21,10 +21,10 @@ members:
     role: "Undergraduate Student"
     enrolled: March 2026
     photo: shah.jpg
-  - name: "Won, Hual-Hual"
+  - name: "Won,Hwalhwal"
     role: "Undergraduate Student"
     enrolled: June 2026
-    photo: hh_won.jpg
+    photo: won-hwalhwal.jpg
   - name: "Jang, Hangyeol"
     role: "Undergraduate Student"
     enrolled: June 2026

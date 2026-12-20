@@ -15,9 +15,20 @@
   </head>
   <body data-page="{{ page.scene }}">
     <header>
-      <img class="scene" src="{{ site.baseurl }}/assets/earth/pages/{{ page.scene }}.jpg" alt="" fetchpriority="high">
+      {% assign scene = site.baseurl | append: '/assets/earth/pages/' | append: page.scene %}
+      <img class="scene" src="{{ scene }}.jpg" alt="" fetchpriority="high">
+      <video class="scene" muted playsinline loop preload="none" aria-hidden="true" disablepictureinpicture>
+        <source media="(max-width: 900px)" src="{{ scene }}-small.mp4" type="video/mp4">
+        <source src="{{ scene }}.mp4" type="video/mp4">
+      </video>
       <div class="lab-bar">{% include lab-nav.html %}</div>
       <h1>{{ page.title | escape }}</h1>
+      <button type="button" class="scene-toggle" aria-label="Play background video" hidden>
+        <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" fill="currentColor">
+          <path class="pause" d="M3 2h3.2v12H3zM9.8 2H13v12H9.8z" />
+          <path class="play" d="M3 1l12 7-12 7z" />
+        </svg>
+      </button>
     </header>
     <main>
       <article>{{ content }}</article>
@@ -25,9 +36,9 @@
     <footer>
       <a href="{{ site.baseurl }}/">RAISE Lab · Changwon National University</a>
       {% if page.scene == 'background' %}
-        <span>Earth imagery courtesy of the <a href="https://eol.jsc.nasa.gov/">Earth Science and Remote Sensing Unit, NASA Johnson Space Center</a></span>
+        <span>Earth footage courtesy of the <a href="https://eol.jsc.nasa.gov/">Earth Science and Remote Sensing Unit, NASA Johnson Space Center</a></span>
       {% else %}
-        <span>Landscape imagery from <a href="https://mixkit.co/">Mixkit</a></span>
+        <span>Landscape footage from <a href="https://mixkit.co/">Mixkit</a></span>
       {% endif %}
     </footer>
   </body>

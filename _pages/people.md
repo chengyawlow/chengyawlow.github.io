@@ -48,6 +48,7 @@ members:
   - name: "Li, Kaichen"
     role: "Ph.D. Student"
     enrolled: September 2026
+    photo: li-kaichen.jpg
   - name: "Lan, Bin"
     role: "Ph.D. Student"
     enrolled: September 2026

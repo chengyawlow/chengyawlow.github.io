@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#07111b" />
+    <title>Welcome to {{ site.title }} · Changwon National University</title>
+    <meta name="description" content="{{ page.excerpt | escape }}" />
+    <link rel="icon" href="{{ site.baseurl }}/assets/earth/raise.svg" type="image/svg+xml" />
+    <link rel="canonical" href="{{ site.url }}{{ site.baseurl }}/" />
+    <meta property="og:title" content="{{ site.title }} · Changwon National University" />
+    <meta property="og:description" content="{{ page.excerpt | escape }}" />
+    <meta property="og:image" content="{{ site.url }}{{ site.baseurl }}/assets/earth/earth.jpg" />
+    <link
+      rel="alternate"
+      type="application/atom+xml"
+      title="{{ site.title }} Feed"
+      href="{{ site.baseurl }}/feed.xml"
+    />
+    <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/home.css" />
+    <script defer src="{{ site.baseurl }}/assets/js/home.js"></script>
+  </head>
+  <body>
+    <main>
+      <div class="hero" id="top">
+        <video
+          muted
+          playsinline
+          loop
+          preload="none"
+          aria-hidden="true"
+          poster="{{ site.baseurl }}/assets/earth/earth.jpg"
+        >
+          <source
+            media="(max-width: 800px)"
+            src="{{ site.baseurl }}/assets/earth/journey-small.mp4"
+            type="video/mp4"
+          />
+          <source src="{{ site.baseurl }}/assets/earth/journey.mp4" type="video/mp4" />
+        </video>
+        <canvas aria-hidden="true"></canvas>
+        <header>
+          <a class="brand" href="{{ site.baseurl }}/"
+            ><strong>RAISE</strong><span>Lab</span><small>Changwon National<br />University</small></a
+          >
+          <nav class="topnav" aria-label="Main">
+            <a href="#about">About</a>
+            <a href="{{ site.baseurl }}/people/">People</a>
+            <a href="{{ site.baseurl }}/publications/">Publications</a>
+            <a href="#news">News</a>
+            <a href="mailto:{{ site.author.email }}">Contact</a>
+          </nav>
+        </header>
+        <div class="welcome">
+          <h1><span>Welcome to</span> RAISE Lab</h1>
+          <p>Responsible AI for Sustainability &amp; Equity</p>
+        </div>
+
+        <div class="controls" hidden>
+          <div class="chapters" role="group" aria-label="Background scenes">
+            <button data-time="0" aria-pressed="true">Earth</button>
+            <button data-time="5.85" aria-pressed="false">Ocean</button>
+            <button data-time="12.85" aria-pressed="false">Waterfall</button>
+            <button data-time="18.5" aria-pressed="false">Forest</button>
+            <button data-time="24" aria-pressed="false">Flowers</button>
+          </div>
+          <button class="info" type="button" aria-label="Film credits" title="Film credits">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M12 11v6m0-10v.6" />
+            </svg>
+          </button>
+          <button class="toggle" type="button" aria-label="Play background video">
+            <svg viewBox="0 0 16 16" aria-hidden="true">
+              <path class="pause" d="M3 2h3.2v12H3zM9.8 2H13v12H9.8z" />
+              <path class="play" d="M3 1l12 7-12 7z" />
+            </svg>
+          </button>
+        </div>
+        <a href="#about" class="down" aria-label="About RAISE Lab">
+          <svg
+            viewBox="0 0 24 24"
+            width="24"
+            height="24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+            aria-hidden="true"
+          >
+            <path d="m4 9 8 8 8-8" />
+          </svg>
+        </a>
+        <dialog aria-labelledby="credits">
+          <button aria-label="Close credits" autofocus>×</button>
+          <h2 id="credits">Film credits</h2>
+          <div>
+            <a
+              href="https://eol.jsc.nasa.gov/beyondthephotography/crewearthobservationsvideos/#CaliCoast_ISS059_2019-05"
+              target="_blank"
+              rel="noopener"
+              >West Coast from North to South</a
+            >
+            was filmed aboard the International Space Station on May 1, 2019. Video courtesy of the
+            <a href="https://eol.jsc.nasa.gov/" target="_blank" rel="noopener"
+              >Earth Science and Remote Sensing Unit, NASA Johnson Space Center</a
+            >.
+          </div>
+          <div>
+            Landscape footage from Mixkit includes
+            <a href="https://mixkit.co/free-stock-video/sea-waves-in-a-little-bay-1954/">the bay</a>,
+            <a href="https://mixkit.co/free-stock-video/turquoise-ocean-background-with-foaming-waves-2091/"
+              >breaking waves</a
+            >,
+            <a
+              href="https://mixkit.co/free-stock-video/beautiful-tropical-waterfall-illuminated-by-the-sun-falls-on-a-50566/"
+              >a waterfall</a
+            >,
+            <a
+              href="https://mixkit.co/free-stock-video/the-camera-slowly-slides-into-the-tranquil-forest-on-a-50847/"
+              >a forest</a
+            >
+            and <a href="https://mixkit.co/free-stock-video/flowers-in-nature-2854/">wildflowers</a>.
+          </div>
+          <div>These scenes were filmed in different locations and edited into a continuous loop.</div>
+        </dialog>
+      </div>
+      <div class="reading" id="about">
+        <aside aria-label="Lab director">
+          <img
+            src="{{ site.baseurl }}/images/{{ site.author.avatar }}"
+            alt="{{ site.author.name }}"
+            width="144"
+            height="144"
+            loading="lazy"
+          />
+          <div>
+            <h2>{{ site.author.name }}</h2>
+            <p>{{ site.author.bio | replace: ' | ', '<br />' }}</p>
+            <p>{{ site.author.affiliation | strip_html }}, {{ site.author.location }}</p>
+            <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+            <div class="profiles">
+              <a href="{{ site.baseurl }}/background/">Background</a>
+              <a href="{{ site.author.googlescholar }}">Google Scholar</a>
+              <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a>
+            </div>
+          </div>
+        </aside>
+        <article>
+          <h2>About</h2>
+          {{ content }}
+        </article>
+      </div>
+    </main>
+    <footer>
+      <nav aria-label="Explore the lab">
+        {% for item in site.data.navigation.main %} {% if item.url != '/projects/' %}
+        <a href="{{ site.baseurl }}{{ item.url }}">{{ item.title }}</a>
+        {% endif %} {% endfor %}
+        <a href="{{ site.baseurl }}/sitemap/">Sitemap</a>
+        <a href="{{ site.baseurl }}/feed.xml">Feed</a>
+      </nav>
+      <a href="#top">Back to top ↑</a>
+      <small>© {{ site.time | date: '%Y' }} {{ site.name }} · {{ site.title }}</small>
+    </footer>
+  </body>
+</html>

@@ -1,10 +1,10 @@
 ---
-layout: single
+layout: home
 permalink: /
 title: "About"
-excerpt: "About"
+excerpt: "Responsible AI for Sustainability & Equity at Changwon National University."
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
@@ -15,7 +15,7 @@ The **RAISE Lab** is led by Cheng-Yaw Low, Assistant Professor in the Department
 
 + **Emerging Directions:** <u>Ecological AI</u> for biodiversity conservation and environmental monitoring; <u>geospatial AI</u> for spatiotemporal modeling and Earth observation; <u>maritime AI</u> for maritime security using remote sensing and multimodal perception; <u>responsible AI</u> learning frameworks (FATE principles with robustness) for real-world deployment.
 
-# News
+## News
 + **Sep. 09, 2026**: Presented our work at ECCV 2026 in Malmö, Sweden
   - Paper Title: [Dual-Margin Embedding for Fine-Grained Long-Tailed Plant Taxonomy](https://link.springer.com/chapter/10.1007/978-3-032-37196-6_29)
 + **Sep. 08, 2026**: Recognized as one of the winning teams (CWNU AIX) in the [Computer Vision for Ecology (CV4E) Challenge](https://cv4e-workshop.github.io/) at ECCV 2026 in Malmö, Sweden

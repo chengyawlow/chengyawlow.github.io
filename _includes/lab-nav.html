@@ -9,10 +9,8 @@
   </svg>
 </button>
 <nav class="topnav" id="lab-links" aria-label="Main">
-  <a href="{{ site.baseurl }}/#about">About</a>
   {% for item in site.data.navigation.main %}
     <a href="{{ site.baseurl }}{{ item.url }}"{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
   {% endfor %}
-  <a href="{{ site.baseurl }}/#news">News</a>
   <a href="mailto:{{ site.author.email }}">Contact</a>
 </nav>

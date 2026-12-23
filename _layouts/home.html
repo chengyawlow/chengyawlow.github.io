@@ -4,6 +4,18 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
     <meta name="theme-color" content="#07111b" />
+    <script>
+      // Keep bookmarks and previously published feed links working after the move.
+      function followSectionLink() {
+        const hash = location.hash;
+        if (hash === "#about") location.replace("{{ site.baseurl }}/about/" + location.search);
+        if (hash === "#news" || hash.startsWith("#news-")) {
+          location.replace("{{ site.baseurl }}/news/" + location.search + (hash === "#news" ? "" : hash));
+        }
+      }
+      followSectionLink();
+      window.addEventListener("hashchange", followSectionLink);
+    </script>
     <title>Welcome to {{ site.title }} · Changwon National University</title>
     <meta name="description" content="{{ page.excerpt | escape }}" />
     <link rel="icon" href="{{ site.baseurl }}/assets/earth/raise.svg" type="image/svg+xml" />
@@ -32,10 +44,10 @@
         >
           <source
             media="(max-width: 800px)"
-            src="{{ site.baseurl }}/assets/earth/journey-small.mp4"
+            src="{{ site.baseurl }}/assets/earth/journey-small.mp4?v=bay1"
             type="video/mp4"
           />
-          <source src="{{ site.baseurl }}/assets/earth/journey.mp4" type="video/mp4" />
+          <source src="{{ site.baseurl }}/assets/earth/journey.mp4?v=bay1" type="video/mp4" />
         </video>
         <canvas aria-hidden="true"></canvas>
         <header class="lab-bar">{% include lab-nav.html %}</header>
@@ -65,19 +77,6 @@
             </svg>
           </button>
         </div>
-        <a href="#about" class="down" aria-label="About RAISE Lab">
-          <svg
-            viewBox="0 0 24 24"
-            width="24"
-            height="24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.6"
-            aria-hidden="true"
-          >
-            <path d="m4 9 8 8 8-8" />
-          </svg>
-        </a>
         <dialog aria-labelledby="credits">
           <button aria-label="Close credits" autofocus>×</button>
           <h2 id="credits">Film credits</h2>
@@ -96,9 +95,6 @@
           <div>
             Landscape footage from Mixkit includes
             <a href="https://mixkit.co/free-stock-video/sea-waves-in-a-little-bay-1954/">the bay</a>,
-            <a href="https://mixkit.co/free-stock-video/turquoise-ocean-background-with-foaming-waves-2091/"
-              >breaking waves</a
-            >,
             <a
               href="https://mixkit.co/free-stock-video/beautiful-tropical-waterfall-illuminated-by-the-sun-falls-on-a-50566/"
               >a waterfall</a
@@ -112,40 +108,6 @@
           <div>These scenes were filmed in different locations and edited into a continuous loop.</div>
         </dialog>
       </div>
-      <div class="reading" id="about">
-        <aside aria-label="Lab director">
-          <img
-            src="{{ site.baseurl }}/images/{{ site.author.avatar }}"
-            alt="{{ site.author.name }}"
-            width="144"
-            height="144"
-            loading="lazy"
-          />
-          <div>
-            <h2>{{ site.author.name }}</h2>
-            <p>{{ site.author.bio | replace: ' | ', '<br />' }}</p>
-            <p>{{ site.author.affiliation | strip_html }}, {{ site.author.location }}</p>
-            <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
-            <div class="profiles">
-              <a href="{{ site.baseurl }}/background/">Background</a>
-              <a href="{{ site.author.googlescholar }}">Google Scholar</a>
-              <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a>
-            </div>
-          </div>
-        </aside>
-        <article>
-          <h2>About</h2>
-          {{ content }}
-        </article>
-      </div>
     </main>
-    <footer>
-      <nav aria-label="Site resources">
-        <a href="{{ site.baseurl }}/sitemap/">Sitemap</a>
-        <a href="{{ site.baseurl }}/feed.xml">Feed</a>
-      </nav>
-      <a href="#top">Back to top ↑</a>
-      <small>© {{ site.time | date: '%Y' }} {{ site.name }} · {{ site.title }}</small>
-    </footer>
   </body>
 </html>

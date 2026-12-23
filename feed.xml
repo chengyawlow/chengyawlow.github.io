@@ -8,13 +8,14 @@ sitemap: false
   <title>{{ site.title | escape }} News</title>
   <id>{{ root }}/feed.xml</id>
   <link rel="self" href="{{ root }}/feed.xml" type="application/atom+xml"/>
-  <link href="{{ root }}/#news"/>
+  <link href="{{ root }}/news/"/>
   <updated>{{ site.data.news.first.date }}T00:00:00+09:00</updated>
   <author><name>{{ site.title | escape }}</name></author>
   {% for item in site.data.news %}
   <entry>
+    {% comment %}Keep the original Atom identifiers so subscribers do not receive duplicates.{% endcomment %}
     <id>{{ root }}/#news-{{ item.id }}</id>
-    <link href="{{ root }}/#news-{{ item.id }}"/>
+    <link href="{{ root }}/news/#news-{{ item.id }}"/>
     <title type="html">{{ item.title | markdownify | strip_html | strip | escape }}</title>
     <updated>{{ item.date }}T00:00:00+09:00</updated>
     <content type="html">{{ item.title | markdownify | escape }}{% if item.details %}{{ item.details | markdownify | escape }}{% endif %}</content>

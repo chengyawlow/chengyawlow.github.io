@@ -1,0 +1,133 @@
+---
+layout: lab
+title: News
+permalink: /news/
+scene: projects
+excerpt: "Research updates, awards and events from RAISE Lab."
+---
+
+{% assign years = site.data.news | group_by_exp: "item", "item.date | date: '%Y'" %}
+{% for year in years %}
+<section class="news-year">
+  <h2>{{ year.name }}</h2>
+  <ul class="news-list">
+    {% for item in year.items %}
+    <li id="news-{{ item.id }}">
+      <time datetime="{{ item.date }}">{{ item.date | date: "%b %d" }}{% if item.end_day %}–{{ item.end_day }}{% endif %}</time>
+      <div>
+        {{ item.title | markdownify }}
+        {% if item.details %}{{ item.details | markdownify }}{% endif %}
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}
+
+<details class="news-archive">
+  <summary>2024 and earlier</summary>
+
+  <ul class="news-list">
+    <li>
+      <time datetime="2024-11-22">Nov. 22, 2024</time>
+      <div>Announced plans to join the Max Planck Institute for Security and Privacy (MPI-SP) in Germany in 2025.</div>
+    </li>
+
+    <li>
+      <time datetime="2024-09-23">Sep. 23, 2024</time>
+      <div>Delivering an invited talk (special lecture series in AI) with Seoul National University of Science and Technology (SeoulTech), South Korea.<br>
+        Talk Title: Ensuring Privacy and Fairness: Face Recognition in the Era of Synthetic Data</div>
+    </li>
+
+    <li>
+      <time datetime="2024-09-07">Sep. 07, 2024</time>
+      <div>Securing a position as one of the winning teams in the
+        <a href="https://eval.ai/web/challenges/challenge-page/2292/overview">Computer Vision for Ecology - Marine Species Classification Challenge</a>,
+        held in conjunction with the European Conference on Computer Vision (ECCV) 2024.</div>
+    </li>
+
+    <li>
+      <time datetime="2024-06-25">June 25, 2024</time>
+      <div>Our journal article has been accepted by the IEEE TIFS (SCIE, IF 6.3).<br>
+        Paper Title: Uncertainty-Aware Face Embedding with Contrastive Learning for Open-Set Evaluation</div>
+    </li>
+
+    <li>
+      <time datetime="2024-06-18">June 18, 2024</time>
+      <div>Attending the CVPR 2024 for an oral presentation.<br>
+        Paper Title:
+        <a href="https://openaccess.thecvf.com/content/CVPR2024W/FRCSyn/papers/Deandres-Tame_Second_Edition_FRCSyn_Challenge_at_CVPR_2024_Face_Recognition_Challenge_CVPRW_2024_paper.pdf">Face Recognition Challenge in the Era of Synthetic Data</a></div>
+    </li>
+
+    <li>
+      <time datetime="2024-05-13">May 13, 2024</time>
+      <div>Delivering an invited talk (online) with Anhui University, China.<br>
+        Talk Title: Ensuring Privacy and Fairness: Face Recognition in the Era of Synthetic Data</div>
+    </li>
+
+    <li>
+      <time datetime="2024-05-02">May 02, 2024</time>
+      <div>Visiting the Max Planck Institute for Security and Privacy, Bochum, Germany.<br>
+        Talk Title: Unlocking Fairness: Progressing Beyond Bias in Generative Models</div>
+    </li>
+
+    <li>
+      <time datetime="2024-04-29">Apr. 29, 2024</time>
+      <div>Attending Machine Behavior Conference, Berlin, Germany.</div>
+    </li>
+
+    <li>
+      <time datetime="2024-04-11">Apr. 11, 2024</time>
+      <div>Securing a position as one of the winning teams in the
+        <a href="https://codalab.lisn.upsaclay.fr/competitions/16970">Face Recognition Challenge in the Era of Synthetic Data</a>,
+        held in conjunction with the IEEE / CVF Computer Vision and Pattern Recognition Conference (CVPR) 2024.</div>
+    </li>
+
+    <li>
+      <time datetime="2024-02-01">Feb. 01, 2024</time>
+      <div>Our journal article has been published in the IEEE TIFS (SCIE, IF 6.3).<br>
+        Paper Title:
+        <a href="https://ieeexplore.ieee.org/document/10418204">Self-Attentive Contrastive Learning for Conditioned Periocular and Face Biometrics</a></div>
+    </li>
+
+    <li>
+      <time datetime="2023-12-20">Dec. 20–22, 2023</time>
+      <div>Attended KSC 2023 (represented by undergraduate intern Kaleb Asfaw) for an oral presentation.<br>
+        Paper Title:
+        <a href="https://www.dbpia.co.kr/Journal/articleDetail?nodeId=NODE11705225">
+          Relaxing Gender Constraint for Identity-Consistent Face Synthesis
+        </a></div>
+    </li>
+
+    <li>
+      <time datetime="2023-11-29">Nov. 29, 2023</time>
+      <div>Visited the University of Cambridge for a project discussion.<br>
+        Project Title: Bridging the Gap: Advancement in Biometrics for Forest Management</div>
+    </li>
+
+    <li>
+      <time datetime="2023-11-20">Nov. 20–24, 2023</time>
+      <div>Attended BMVC 2023 for an oral presentation.<br>
+        Paper Title:
+        <a href="https://papers.bmvc2023.org/0282.pdf">
+          SlackedFace: Learning a Slacked Margin for Low-Resolution Face Recognition
+        </a></div>
+    </li>
+
+    <li>
+      <time datetime="2023-11-03">Nov. 03, 2023</time>
+      <div>Delivered a talk in the KAIST Urban X Seminar Series.<br>
+        Talk Title: Cultivating Greener Cities: Unveiling the Power of Forest Biometrics in Urbanization</div>
+    </li>
+
+    <li>
+      <time datetime="2023-06-18">June 18–22, 2023</time>
+      <div>Attended CVPR 2023 for a poster presentation.<br>
+        Paper Title:
+        <a href="https://openaccess.thecvf.com/content/CVPR2023/papers/Chai_Recognizability_Embedding_Enhancement_for_Very_Low-Resolution_Face_Recognition_and_Quality_CVPR_2023_paper.pdf">
+          Recognizability Embedding Enhancement for Very Low-Resolution Face Recognition and Quality Estimation
+        </a></div>
+    </li>
+  </ul>
+
+</details>

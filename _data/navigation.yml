@@ -1,4 +1,6 @@
 main:
+  - title: About
+    url: /about/
   - title: People
     url: /people/
   - title: Publications
@@ -11,3 +13,5 @@ main:
     url: /talks/
   - title: Teaching
     url: /teaching/
+  - title: News
+    url: /news/

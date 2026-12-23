@@ -11,9 +11,10 @@
     <meta property="og:description" content="{{ page.excerpt | escape }}">
     <meta property="og:image" content="{{ site.url }}{{ site.baseurl }}/assets/earth/pages/{{ page.scene }}.jpg">
     <link rel="icon" href="{{ site.baseurl }}/assets/earth/raise.svg" type="image/svg+xml">
+    <link rel="alternate" type="application/atom+xml" title="{{ site.title }} News" href="{{ site.baseurl }}/feed.xml">
     {% include lab-assets.html theme="lab" %}
   </head>
-  <body data-page="{{ page.scene }}">
+  <body id="top" data-page="{{ page.url | split: '/' | last }}" data-scene="{{ page.scene }}">
     <header>
       {% assign scene = site.baseurl | append: '/assets/earth/pages/' | append: page.scene %}
       <img class="scene" src="{{ scene }}.jpg" alt="" fetchpriority="high">
@@ -22,7 +23,7 @@
         <source src="{{ scene }}.mp4" type="video/mp4">
       </video>
       <div class="lab-bar">{% include lab-nav.html %}</div>
-      <h1>{{ page.title | escape }}</h1>
+      <h1>{{ page.heading | default: page.title | escape }}</h1>
       <button type="button" class="scene-toggle" aria-label="Play background video" hidden>
         <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" fill="currentColor">
           <path class="pause" d="M3 2h3.2v12H3zM9.8 2H13v12H9.8z" />
@@ -34,7 +35,13 @@
       <article>{{ content }}</article>
     </main>
     <footer>
-      <a href="{{ site.baseurl }}/">RAISE Lab · Changwon National University</a>
+      <a href="{{ site.baseurl }}/">{{ site.title }} · Changwon National University</a>
+      <nav aria-label="Site resources">
+        <a href="{{ site.baseurl }}/sitemap/">Sitemap</a>
+        <a href="{{ site.baseurl }}/feed.xml">News feed</a>
+        <a href="#top">Back to top ↑</a>
+      </nav>
+      <span>© {{ site.time | date: '%Y' }} {{ site.name }}</span>
       {% if page.scene == 'background' %}
         <span>Earth footage courtesy of the <a href="https://eol.jsc.nasa.gov/">Earth Science and Remote Sensing Unit, NASA Johnson Space Center</a></span>
       {% else %}

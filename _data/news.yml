@@ -1,4 +1,4 @@
-# Most recent first. Keep each id stable for the homepage and Atom feed.
+# Most recent first. Keep each id stable for the News page and Atom feed.
 - id: eccv-presentation
   date: "2026-09-09"
   title: >-

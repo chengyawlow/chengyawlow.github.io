@@ -100,23 +100,23 @@ header::after {
     transition: none;
   }
 }
-body[data-page="people"] h1,
-body[data-page="teaching"] h1 {
+body[data-scene="people"] h1,
+body[data-scene="teaching"] h1 {
   font-size: clamp(48px, 6.25vw, 120px);
 }
-body[data-page="people"] {
+body[data-scene="people"] {
   --pos: 50% 64%;
 }
-body[data-page="publications"] {
+body[data-scene="publications"] {
   --pos: 50% 41%;
 }
-body[data-page="background"] {
+body[data-scene="background"] {
   --pos: 50% 21%;
 }
-body[data-page="talks"] {
+body[data-scene="talks"] {
   --pos: 32% 42%;
 }
-body[data-page="teaching"] {
+body[data-scene="teaching"] {
   --pos: 50% 22%;
 }
 h1 {
@@ -284,12 +284,6 @@ summary {
   grid-template-columns: minmax(180px, 26%) 1fr;
   align-items: baseline;
 }
-.site-index .links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px 24px;
-  margin-left: 0;
-}
 .entry.site-index p {
   margin: 0;
 }
@@ -356,10 +350,22 @@ footer {
   padding: 28px 0 42px;
   font-size: 14px;
   color: #496662;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 14px 32px;
+}
+footer nav {
   display: flex;
   flex-wrap: wrap;
-  gap: 12px 32px;
-  justify-content: space-between;
+  gap: 10px 24px;
+}
+footer nav,
+footer span:last-child {
+  justify-self: end;
+  text-align: right;
+}
+footer span {
+  font-size: 13px;
 }
 @media (max-width: 1050px) {
   .members {
@@ -374,6 +380,14 @@ footer {
   }
 }
 @media (max-width: 880px) {
+  footer {
+    grid-template-columns: 1fr;
+  }
+  footer nav,
+  footer span:last-child {
+    justify-self: start;
+    text-align: left;
+  }
   .links {
     grid-column: 1/-1;
     display: flex;
@@ -501,5 +515,150 @@ footer {
   }
   .project img {
     aspect-ratio: 2;
+  }
+}
+
+.about-lab {
+  display: grid;
+  grid-template-columns: minmax(225px, 25%) 1fr;
+  gap: clamp(40px, 6vw, 90px);
+}
+.about-lab aside {
+  color: #395455;
+  font-size: 15px;
+  line-height: 1.55;
+}
+.about-lab img {
+  border-radius: 50%;
+  object-fit: cover;
+}
+.about-lab aside h2 {
+  margin: 14px 0 10px;
+  font: bold 23px/1.25 "Helvetica Neue", Arial, sans-serif;
+}
+.about-lab aside p {
+  margin: 0.7em 0;
+}
+.profiles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  margin-top: 0.7em;
+}
+.overview > p:first-child {
+  font-size: 1.15em;
+  color: var(--ink);
+}
+.overview h2 {
+  margin: 1em 0 0.4em;
+  font-size: clamp(30px, 2.6vw, 42px);
+}
+.news-year {
+  display: grid;
+  grid-template-columns: 17% 1fr;
+  gap: 14px;
+}
+.news-year + .news-year,
+.news-archive {
+  margin-top: 42px;
+}
+.news-year h2 {
+  margin: 0;
+  align-self: start;
+}
+@media (min-width: 801px) {
+  .news-year h2 {
+    position: sticky;
+    top: 24px;
+  }
+}
+.news-list {
+  margin: 0;
+}
+.news-list > li {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 18px;
+  margin: 0;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line);
+  scroll-margin-top: 24px;
+}
+.news-year .news-list > li:first-child {
+  padding-top: 0;
+}
+.news-list > li:target {
+  background: #eaf2ee;
+  box-shadow: -10px 0 #eaf2ee, 10px 0 #eaf2ee;
+}
+.news-list time {
+  font-size: 15px;
+  line-height: 1.8;
+  font-weight: 600;
+  color: var(--teal);
+}
+.news-list p {
+  color: var(--ink);
+}
+.news-list ul {
+  margin: 0.3em 0 0;
+}
+.news-list ul ul {
+  padding-left: 1em;
+}
+.news-archive summary {
+  padding: 12px 0;
+  font-weight: 600;
+}
+.news-archive li {
+  grid-template-columns: 17% 1fr;
+  gap: 14px;
+}
+@media (max-width: 800px) {
+  .about-lab {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .about-lab aside {
+    display: flex;
+    gap: 18px;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 28px;
+    font-size: 14px;
+  }
+  .about-lab aside h2 {
+    margin-top: 0;
+    font-size: 21px;
+  }
+  .about-lab img {
+    width: clamp(60px, 18vw, 110px);
+    height: auto;
+    aspect-ratio: 1;
+    align-self: start;
+  }
+  .news-year {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+@media (max-width: 560px) {
+  .about-lab aside {
+    display: block;
+  }
+  .about-lab img {
+    float: left;
+    width: 82px;
+    margin-right: 18px;
+  }
+  .about-lab aside p + p {
+    clear: both;
+  }
+  .profiles {
+    gap: 8px 12px;
+  }
+  .news-list > li {
+    grid-template-columns: 1fr;
+    gap: 4px;
+    padding: 18px 0;
   }
 }

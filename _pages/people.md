@@ -20,7 +20,7 @@ members:
   - name: "Shah, Nawaz Hasham"
     role: "Undergraduate Student"
     enrolled: March 2026
-    photo: shah.jpg
+    photo: shah.jpg?v=2
   - name: "Won, Hwalhwal"
     role: "Undergraduate Student"
     enrolled: June 2026

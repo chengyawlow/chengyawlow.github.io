@@ -25,10 +25,6 @@ members:
     role: "Undergraduate Student"
     enrolled: June 2026
     photo: won-hwalhwal.jpg
-  - name: "Jang, Hangyeol"
-    role: "Undergraduate Student"
-    enrolled: June 2026
-    photo: hg_jang.jpg
   - name: "Seon, Joonbeen"
     role: "Undergraduate Student"
     enrolled: September 2026

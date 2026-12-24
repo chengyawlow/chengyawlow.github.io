@@ -5,18 +5,21 @@
   --line: #d5e0db;
   --teal: #106458;
   --ink: #123336;
-  --serif: "Times New Roman", serif;
+  --font: Arial, sans-serif;
 }
 body {
   margin: 0;
   background: #fafaf7;
   color: var(--ink);
-  font:
-    17px/1.62 "Helvetica Neue",
-    Arial,
-    sans-serif;
+  font: 17px/1.62 var(--font);
   -webkit-font-smoothing: antialiased;
   overflow-wrap: anywhere;
+}
+em,
+i,
+cite,
+address {
+  font-style: normal;
 }
 a {
   color: var(--teal);
@@ -120,7 +123,7 @@ body[data-scene="teaching"] {
   --pos: 50% 22%;
 }
 h1 {
-  font: normal clamp(60px, 6.25vw, 120px) / 1 var(--serif);
+  font: normal clamp(60px, 6.25vw, 120px) / 1 var(--font);
   letter-spacing: -0.046em;
   margin: 52px 0 0;
   text-shadow: 0 2px 16px #02152366;
@@ -141,7 +144,7 @@ p {
   margin: 0;
 }
 h2 {
-  font: normal clamp(35px, 3.1vw, 56px) / 1.1 var(--serif);
+  font: normal clamp(35px, 3.1vw, 56px) / 1.1 var(--font);
   letter-spacing: -0.035em;
   margin: 1.34em 0 0.72em;
   text-wrap: balance;
@@ -152,7 +155,7 @@ article > h2:first-child {
 .entry h2,
 .course h3 {
   margin: 0;
-  font: normal clamp(25px, 2.2vw, 38px) / 1.18 var(--serif);
+  font: normal clamp(25px, 2.2vw, 38px) / 1.18 var(--font);
   letter-spacing: -0.02em;
   text-wrap: pretty;
 }
@@ -199,19 +202,22 @@ summary {
   font-size: 0.96em;
   font-weight: 400;
 }
+.director,
+.director-awards {
+  --portrait-width: 152px;
+  gap: 36px;
+  padding-bottom: 32px;
+}
 .director {
   display: flex;
   align-items: center;
-  gap: 36px;
-  border-bottom: 1px solid var(--line);
-  padding-bottom: 40px;
 }
 .director h2 {
   margin: 0.1em 0 0.22em;
   font-size: clamp(36px, 3.6vw, 62px);
 }
 .director img {
-  width: 152px;
+  width: var(--portrait-width);
   height: 170px;
   object-fit: cover;
   border-radius: 3px;
@@ -219,6 +225,27 @@ summary {
 .director p {
   margin: 0;
   font-size: 16px;
+}
+.director-awards {
+  display: grid;
+  grid-template-columns: var(--portrait-width) 1fr;
+  align-items: baseline;
+  border-bottom: 1px solid var(--line);
+  font-size: 16px;
+  text-wrap: pretty;
+}
+.director-awards h3 {
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  scroll-margin-top: 24px;
+}
+.director-awards ul,
+.director-awards li {
+  margin: 0;
+}
+.director-awards li + li {
+  margin-top: 0.6em;
 }
 .links {
   display: grid;
@@ -291,14 +318,11 @@ summary {
   color: var(--teal);
 }
 .entry .label {
-  font: normal 34px/1.12 var(--serif);
+  font: normal 34px/1.12 var(--font);
   letter-spacing: -0.03em;
 }
 .entry .label small {
-  font:
-    500 14px/1.25 "Helvetica Neue",
-    Arial,
-    sans-serif;
+  font: 500 14px/1.25 var(--font);
   letter-spacing: 0;
   margin-top: 7px;
 }
@@ -371,11 +395,12 @@ footer span {
   .members {
     grid-template-columns: repeat(2, 1fr);
   }
-  .director {
+  .director,
+  .director-awards {
+    --portrait-width: 118px;
     gap: 22px;
   }
   .director img {
-    width: 118px;
     height: 142px;
   }
 }
@@ -398,6 +423,13 @@ footer span {
   .director {
     display: grid;
     grid-template-columns: auto 1fr;
+  }
+  .director-awards {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .director-awards li + li {
+    margin-top: 0.9em;
   }
   .course {
     grid-template-columns: 1fr;
@@ -534,7 +566,7 @@ footer span {
 }
 .about-lab aside h2 {
   margin: 14px 0 10px;
-  font: bold 23px/1.25 "Helvetica Neue", Arial, sans-serif;
+  font: bold 23px/1.25 var(--font);
 }
 .about-lab aside p {
   margin: 0.7em 0;

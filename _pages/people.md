@@ -68,6 +68,33 @@ members:
   </div>
 </div>
 
+<section class="director-awards" aria-labelledby="awards" markdown="1">
+### Awards
+
++ Winning Team (Team Name: CWNU AIX),
+  <a href="https://cv4e-workshop.github.io/competition.html" target="_blank" rel="noopener noreferrer">
+    Computer Vision for Ecology Challenge, ECCV 2026
+  </a>
++ Recipient of the 3MT People’s Choice Award,
+  <a href="https://sites.google.com/view/globalsouthai-aaai-26/home" target="_blank" rel="noopener noreferrer">
+    Empowering Global South AI, AAAI 2026
+  </a>
++ Amazon Research Award 2025,
+  <a href="https://www.amazon.science/research-awards/recipients/cheng-yaw-low" target="_blank" rel="noopener noreferrer">
+    Forest-Blossom (Sustainability Track)
+  </a>
++ Winning Team,
+  <a href="https://frcsyn.github.io/" target="_blank" rel="noopener noreferrer">
+    Face Recognition Challenge in the Era of Synthetic Data, CVPR 2024
+  </a>
++ Winning Team,
+  <a href="https://cv4e.netlify.app/papers/" target="_blank" rel="noopener noreferrer">
+    Computer Vision for Ecology Challenge, ECCV 2024
+  </a>
++ Korean Research Fellowship Brain Pool (2019-2022), National Research Foundation of Korea, Republic of Korea
++ Global Leader Fellowship (2014-2018), Yonsei University, Republic of Korea
+</section>
+
 ## Students & Lab Members
 
 <ul class="members" role="list">

@@ -1,16 +1,18 @@
 <a class="brand" href="{{ site.baseurl }}/" aria-label="RAISE Lab home">
   <strong>RAISE</strong><span>Lab</span><small>Changwon National<br />University</small>
 </a>
-<button class="menu-toggle" type="button" aria-controls="lab-links">
-  Menu
-  <svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6">
-    <path d="M1 7H21M1 15H21" />
-    <path d="M3 3L19 19M19 3L3 19" />
-  </svg>
-</button>
-<nav class="topnav" id="lab-links" aria-label="Main">
-  {% for item in site.data.navigation.main %}
-    <a href="{{ site.baseurl }}{{ item.url }}"{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
-  {% endfor %}
-  <a href="mailto:{{ site.author.email }}">Contact</a>
-</nav>
+<details class="lab-menu">
+  <summary class="menu-toggle">
+    Menu
+    <svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6">
+      <path d="M1 7H21M1 15H21" />
+      <path d="M3 3L19 19M19 3L3 19" />
+    </svg>
+  </summary>
+  <nav class="topnav" id="lab-links" aria-label="Main">
+    {% for item in site.data.navigation.main %}
+      <a href="{{ site.baseurl }}{{ item.url }}"{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+    {% endfor %}
+    <a href="mailto:{{ site.author.email }}">Contact</a>
+  </nav>
+</details>

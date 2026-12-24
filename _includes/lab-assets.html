@@ -1,4 +1,4 @@
-{% assign build = site.github.build_revision | default: 'nav2' | slice: 0, 10 %}
+{% assign build = site.github.build_revision | default: 'nav3' | slice: 0, 10 %}
 {% if include.theme %}
   <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/{{ include.theme }}.css?v={{ build }}">
 {% endif %}

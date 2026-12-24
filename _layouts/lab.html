@@ -10,7 +10,9 @@
     <meta property="og:title" content="{{ page.title | escape }} · {{ site.title }}">
     <meta property="og:description" content="{{ page.excerpt | escape }}">
     {% assign scene = site.baseurl | append: '/assets/earth/pages/' | append: page.scene %}
-    <meta property="og:image" content="{{ site.url }}{{ scene }}.jpg">
+    {% assign version = site.data.scenes[page.scene].version %}
+    {% if version %}{% assign version = version | prepend: '?v=' %}{% endif %}
+    <meta property="og:image" content="{{ site.url }}{{ scene }}.jpg{{ version }}">
     <link rel="icon" href="{{ site.baseurl }}/assets/earth/raise.svg" type="image/svg+xml">
     <link rel="alternate" type="application/atom+xml" title="{{ site.title }} News" href="{{ site.baseurl }}/feed.xml">
     {% include lab-assets.html theme="lab" %}
@@ -18,12 +20,12 @@
   <body id="top" data-page="{{ page.url | split: '/' | last }}" data-scene="{{ page.scene }}">
     <header>
       <picture>
-        <source media="(max-width: 900px)" srcset="{{ scene }}-small.jpg">
-        <img class="scene" src="{{ scene }}.jpg" alt="" fetchpriority="high">
+        <source media="(max-width: 900px)" srcset="{{ scene }}-small.jpg{{ version }}">
+        <img class="scene" src="{{ scene }}.jpg{{ version }}" alt="" fetchpriority="high">
       </picture>
       <video class="scene" muted playsinline loop preload="none" aria-hidden="true" disablepictureinpicture>
-        <source media="(max-width: 900px)" src="{{ scene }}-small.mp4" type="video/mp4">
-        <source src="{{ scene }}.mp4" type="video/mp4">
+        <source media="(max-width: 900px)" src="{{ scene }}-small.mp4{{ version }}" type="video/mp4">
+        <source src="{{ scene }}.mp4{{ version }}" type="video/mp4">
       </video>
       <div class="lab-bar">{% include lab-nav.html %}</div>
       <h1>{{ page.heading | default: page.title | escape }}</h1>

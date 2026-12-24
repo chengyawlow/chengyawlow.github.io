@@ -11,10 +11,15 @@ forest:
   source: Mixkit
   url: https://mixkit.co/free-stock-video/the-camera-slowly-slides-into-the-tranquil-forest-on-a-50847/
 biometrics:
-  credit: Original animation of a synthetic fingerprint
+  version: 3
+  credit: Original animation of a synthetic fingerprint scan
 maritime:
-  credit: Container ship footage by
-  source: Alexander Bobrov on Pexels
-  url: https://www.pexels.com/video/aerial-footage-of-a-cargo-ship-at-sea-loaded-with-containers-2943126/
+  version: 2
+  credit: Aerial footage of the ships by
+  source: Mike Fiske on Pexels
+  url: https://www.pexels.com/video/drone-shot-of-ships-in-sea-9965196/
 physical:
-  credit: Original 3D animation of a robotic arm
+  version: 3
+  credit: Robotic arm footage by
+  source: Usman AbdulrasheedGambo on Pexels
+  url: https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/

@@ -125,17 +125,17 @@ body[data-scene="forest"] {
   --pos: 50% 60%;
 }
 body[data-scene="biometrics"] {
-  --pos: 64% 46%;
+  --pos: 60% 48%;
 }
 body[data-scene="maritime"] {
-  --pos: 57% 56%;
+  --pos: 85% 50%;
 }
 body[data-scene="physical"] {
-  --pos: 78% 66%;
+  --pos: 48% 14%;
 }
 @media (max-width: 900px) {
-  body[data-scene="physical"] {
-    --pos: 52% 45%;
+  body[data-scene="maritime"] {
+    --pos: 70% 53%;
   }
 }
 h1 {

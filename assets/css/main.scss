@@ -43,3 +43,19 @@
 .archive__item {
   overflow-wrap: anywhere;
 }
+
+// Keep pages using the original theme consistent with the lab pages.
+#main {
+  h1, h2, h3, h4, h5, h6, b, strong, .btn, .toc a {
+    font-weight: normal;
+  }
+
+  .page__title {
+    font-size: 22px;
+  }
+}
+
+.page__footer-follow a,
+.page__footer-follow strong {
+  font-weight: normal;
+}

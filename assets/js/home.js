@@ -59,20 +59,21 @@ credits.addEventListener("click", (e) => {
   )
     credits.close();
 });
-// Follow the coastline, the falling water and the foreground flowers inside a narrow crop.
+// Keep the coast, eyes and moving gripper in frame on portrait screens.
 const focalPoints = [
   [0, 50],
   [4, 47],
   [7, 42],
   [9, 42],
   [10, 41],
-  [13, 31],
-  [15, 31],
-  [17, 34],
-  [19.8, 50],
-  [22, 51],
-  [24.5, 61],
-  [27.5, 61],
+  [13, 50],
+  [15.75, 51],
+  [18, 69],
+  [19, 69],
+  [23.9, 17],
+  [24.85, 17],
+  [26.65, 41],
+  [28, 43],
   [30, 50],
 ];
 function frame(t) {

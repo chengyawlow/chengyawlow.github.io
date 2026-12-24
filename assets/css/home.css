@@ -241,8 +241,9 @@ dialog div + div {
       rgba(3, 15, 25, 0.05) 26%,
       rgba(4, 16, 25, 0.54) 43%,
       rgba(4, 16, 25, 0.52) 60%,
-      #04151e14 79%,
-      #02111ba0
+      #04151e14 72%,
+      #02111b8a 88%,
+      #02111bb0
     );
   }
 }
@@ -257,7 +258,7 @@ dialog div + div {
     justify-content: space-between;
   }
   .chapters button {
-    font-size: clamp(12px, 3.25vw, 15px);
+    font-size: 14px;
     min-width: 33px;
   }
   .info {
@@ -269,6 +270,36 @@ dialog div + div {
     width: 38px;
     min-height: 38px;
     margin-left: 1vw;
+  }
+}
+@media (max-width: 540px) {
+  .controls {
+    align-items: flex-end;
+    gap: clamp(8px, 10vw - 24px, 20px);
+  }
+  /* Put the two AI topics below the three landscape buttons. */
+  .chapters {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    justify-items: start;
+    column-gap: 8px;
+  }
+  .chapters button {
+    font-size: clamp(12px, 3.5vw, 15px);
+  }
+  .chapters button:nth-child(2) {
+    justify-self: center;
+  }
+  .chapters button:nth-child(3) {
+    justify-self: end;
+  }
+  .chapters button:nth-child(4) {
+    grid-column: span 2;
+    text-wrap: balance;
+  }
+  .toggle {
+    flex: none;
+    margin: 0 0 3px;
   }
 }
 @media (orientation: landscape) and (max-height: 520px) {

@@ -5,15 +5,29 @@
   --line: #d5e0db;
   --teal: #106458;
   --ink: #123336;
-  --font: Arial, sans-serif;
+  --font: "Helvetica Neue", "Segoe UI", Roboto, system-ui, Arial, sans-serif;
 }
 body {
   margin: 0;
   background: #fafaf7;
   color: var(--ink);
-  font: 16px/1.62 var(--font);
+  font: 300 16px/1.62 var(--font);
   -webkit-font-smoothing: antialiased;
   overflow-wrap: anywhere;
+}
+.lab-menu {
+  font-family: var(--font);
+  font-weight: 300;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+article b,
+article strong {
+  font-weight: inherit;
 }
 em,
 i,
@@ -119,8 +133,9 @@ body[data-scene="teaching"] {
   --pos: 50% 22%;
 }
 h1 {
-  font: normal clamp(46px, 4.8vw, 84px) / 1.08 var(--font);
-  letter-spacing: -0.046em;
+  font-size: clamp(46px, 4.8vw, 84px);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
   margin: 52px 0 0;
   text-shadow: 0 2px 16px #02152366;
   text-align: center;
@@ -134,18 +149,15 @@ footer {
 article {
   padding: clamp(40px, 4vw, 76px) 0 85px;
 }
-article b,
-article strong {
-  font-weight: normal;
-}
 h2,
 h3,
 p {
   margin: 0;
 }
 h2 {
-  font: normal clamp(26px, 2.35vw, 38px) / 1.15 var(--font);
-  letter-spacing: -0.035em;
+  font-size: clamp(26px, 2.35vw, 38px);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
   margin: 1.34em 0 0.72em;
   text-wrap: balance;
 }
@@ -156,8 +168,9 @@ article > h2:first-child {
 .entry h2,
 .course h3 {
   margin: 0;
-  font: normal clamp(20px, 1.7vw, 26px) / 1.25 var(--font);
-  letter-spacing: -0.02em;
+  font-size: clamp(20px, 1.7vw, 26px);
+  line-height: 1.25;
+  letter-spacing: -0.01em;
   text-wrap: pretty;
 }
 .entry h2 a {
@@ -235,7 +248,6 @@ summary {
 }
 .director-awards h3 {
   font-size: 20px;
-  font-weight: normal;
   letter-spacing: -0.02em;
   scroll-margin-top: 24px;
 }
@@ -317,7 +329,7 @@ summary {
   color: var(--teal);
 }
 .entry .label small {
-  font: normal 14px/1.25 var(--font);
+  font-size: 14px;
   letter-spacing: 0;
   margin-top: 7px;
 }
@@ -557,7 +569,8 @@ footer span {
 }
 .about-lab aside h2 {
   margin: 14px 0 10px;
-  font: normal 20px/1.25 var(--font);
+  font-size: 20px;
+  line-height: 1.25;
 }
 .about-lab aside p {
   margin: 0.7em 0;

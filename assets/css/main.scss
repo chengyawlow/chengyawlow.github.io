@@ -45,9 +45,16 @@
 }
 
 // Keep pages using the original theme consistent with the lab pages.
+.lab-menu,
+#main,
+.page__footer {
+  font-family: $sans-serif;
+  font-weight: 300;
+}
+
 #main {
   h1, h2, h3, h4, h5, h6, b, strong, .btn, .toc a {
-    font-weight: normal;
+    font-weight: inherit;
   }
 
   .page__title {
@@ -57,5 +64,5 @@
 
 .page__footer-follow a,
 .page__footer-follow strong {
-  font-weight: normal;
+  font-weight: inherit;
 }

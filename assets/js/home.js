@@ -4,7 +4,9 @@ const reduced = matchMedia("(prefers-reduced-motion: reduce)");
 const still = document.querySelector("canvas"),
   credits = document.querySelector("dialog");
 const scenes = Array.from(document.querySelectorAll(".chapters button"));
-const times = [0, 5, 12, 17.5, 23, 29];
+// The final second of the loop is the first second of the Earth chapter.
+const loopDuration = 35;
+const times = [-1, 5, 12, 17.5, 22.5, 28, loopDuration - 1];
 let current = -1;
 function sync() {
   control.title = (film.paused ? "Play" : "Pause") + " background video";
@@ -59,7 +61,7 @@ credits.addEventListener("click", (e) => {
   )
     credits.close();
 });
-// Keep the coast, eyes and moving gripper in frame on portrait screens.
+// Time, horizontal focus for portrait crops, optional vertical focus for wide screens.
 const focalPoints = [
   [0, 50],
   [4, 47],
@@ -70,28 +72,32 @@ const focalPoints = [
   [15.75, 51],
   [18, 69],
   [19, 69],
-  [23.9, 17],
-  [24.85, 17],
-  [26.65, 41],
-  [28, 43],
-  [30, 50],
+  [21.75, 39],
+  [23.25, 63, 26],
+  [27.25, 71, 26],
+  [28.85, 17],
+  [29.85, 17],
+  [31.65, 41],
+  [33, 43],
+  [loopDuration, 50],
 ];
 function frame(t) {
+  const position = t >= times[scenes.length] ? t - loopDuration : t;
   let idx = 0;
-  if (t < 29) while (t >= times[idx + 1]) idx++;
+  while (position >= times[idx + 1]) idx++;
   if (idx !== current) {
     current = idx;
     scenes.forEach((b, i) => b.setAttribute("aria-pressed", String(i === idx)));
   }
-  const fraction =
-    idx === 0 ? (t >= 29 ? t - 29 : t + 1) / 6 : (t - times[idx]) / (times[idx + 1] - times[idx]);
+  const fraction = (position - times[idx]) / (times[idx + 1] - times[idx]);
   scenes[idx].style.setProperty("--played", fraction);
   const k = focalPoints.findIndex(([stop]) => stop > t);
   if (k > 0) {
-    const [a, x] = focalPoints[k - 1],
-      [b, y] = focalPoints[k],
-      q = (t - a) / (b - a);
-    film.style.setProperty("--focus", x + (y - x) * q * q * (3 - 2 * q) + "%");
+    const [a, x1, y1 = 50] = focalPoints[k - 1],
+      [b, x2, y2 = 50] = focalPoints[k],
+      q = (t - a) / (b - a),
+      ease = q * q * (3 - 2 * q);
+    film.style.setProperty("--focus", `${x1 + (x2 - x1) * ease}% ${y1 + (y2 - y1) * ease}%`);
   }
 }
 if (film.requestVideoFrameCallback) {

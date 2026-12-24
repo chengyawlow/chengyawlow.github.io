@@ -2,7 +2,7 @@
 layout: lab
 title: "Teaching"
 permalink: /teaching/
-scene: teaching
+scene: physical
 excerpt: "Undergraduate and graduate courses at Changwon National University."
 semesters:
   - year: 2026

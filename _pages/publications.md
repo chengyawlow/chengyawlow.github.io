@@ -2,7 +2,7 @@
 layout: lab
 title: "Selected Publications"
 permalink: /publications/
-scene: publications
+scene: biometrics
 excerpt: "Selected conference and journal articles by Cheng-Yaw Low and collaborators."
 papers:
   - year: 2026

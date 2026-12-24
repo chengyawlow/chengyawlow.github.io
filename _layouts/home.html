@@ -44,10 +44,10 @@
         >
           <source
             media="(max-width: 800px)"
-            src="{{ site.baseurl }}/assets/earth/journey-small.mp4?v=ai2"
+            src="{{ site.baseurl }}/assets/earth/journey-small.mp4?v=ai4"
             type="video/mp4"
           />
-          <source src="{{ site.baseurl }}/assets/earth/journey.mp4?v=ai2" type="video/mp4" />
+          <source src="{{ site.baseurl }}/assets/earth/journey.mp4?v=ai4" type="video/mp4" />
         </video>
         <canvas aria-hidden="true"></canvas>
         <header class="lab-bar">{% include lab-nav.html %}</header>
@@ -102,13 +102,9 @@
             footage comes from Mixkit.
           </div>
           <div>
-            The face mesh tracks the movement in
-            <a href="https://www.pexels.com/video/video-of-man-being-scanned-8090421/">cottonbro studio’s facial scan</a>.
-            The tracking overlay follows a
-            <a href="https://www.pexels.com/video/top-view-footage-of-a-boat-in-the-middle-of-the-sea-3771136/">boat filmed from above by Taryn Elliott</a>.
-            Pavel Danilyuk filmed the
-            <a href="https://www.pexels.com/video/an-elderly-man-playing-chess-with-a-robot-8327788/">chess game with a robotic arm</a>.
-            All three clips come from Pexels.
+            {% include scene-credit.html scene="biometrics" %}.
+            {% include scene-credit.html scene="maritime" %}.
+            {% include scene-credit.html scene="physical" %}.
           </div>
         </dialog>
       </div>

@@ -2,7 +2,7 @@
 layout: lab
 title: "Academic Background"
 permalink: /background/
-scene: background
+scene: earth
 redirect_from:
   - /cv/
   - /resume

@@ -2,7 +2,7 @@
 layout: lab
 title: Sitemap
 permalink: /sitemap/
-scene: people
+scene: earth
 excerpt: "Explore RAISE Lab, our people, research, talks and teaching."
 ---
 

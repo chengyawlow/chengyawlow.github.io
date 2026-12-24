@@ -2,7 +2,7 @@
 layout: lab
 title: "People"
 permalink: /people/
-scene: people
+scene: biometrics
 excerpt: "Meet the lab director, students and research mentors at RAISE Lab."
 members:
   - name: "Lei, Han"

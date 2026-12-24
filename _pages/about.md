@@ -3,7 +3,7 @@ layout: lab
 title: About
 heading: About RAISE Lab
 permalink: /about/
-scene: background
+scene: earth
 excerpt: "Meet the lab director and explore our research in responsible AI for sustainability and equity."
 redirect_from:
   - /about.html

@@ -2,7 +2,7 @@
 layout: lab
 title: "Talks & Presentations"
 permalink: /talks/
-scene: talks
+scene: maritime
 excerpt: "Conference presentations, visiting talks and invited lectures by Cheng-Yaw Low."
 presentations:
   - year: 2026

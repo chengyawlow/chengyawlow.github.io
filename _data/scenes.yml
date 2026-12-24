@@ -1,0 +1,20 @@
+earth:
+  credit: Earth footage courtesy of the
+  source: Earth Science and Remote Sensing Unit, NASA Johnson Space Center
+  url: https://eol.jsc.nasa.gov/beyondthephotography/crewearthobservationsvideos/#CaliCoast_ISS059_2019-05
+ocean:
+  credit: Ocean footage from
+  source: Mixkit
+  url: https://mixkit.co/free-stock-video/sea-waves-in-a-little-bay-1954/
+forest:
+  credit: Forest footage from
+  source: Mixkit
+  url: https://mixkit.co/free-stock-video/the-camera-slowly-slides-into-the-tranquil-forest-on-a-50847/
+biometrics:
+  credit: Original animation of a synthetic fingerprint
+maritime:
+  credit: Container ship footage by
+  source: Alexander Bobrov on Pexels
+  url: https://www.pexels.com/video/aerial-footage-of-a-cargo-ship-at-sea-loaded-with-containers-2943126/
+physical:
+  credit: Original 3D animation of a robotic arm

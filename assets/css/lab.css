@@ -53,6 +53,7 @@ header {
   display: grid;
   place-items: center;
 }
+header picture,
 header .scene,
 header::after {
   position: absolute;
@@ -117,20 +118,25 @@ header::after {
     transition: none;
   }
 }
-body[data-scene="people"] {
-  --pos: 50% 64%;
+body[data-scene="earth"] {
+  --pos: 50% 24%;
 }
-body[data-scene="publications"] {
-  --pos: 50% 41%;
+body[data-scene="forest"] {
+  --pos: 50% 60%;
 }
-body[data-scene="background"] {
-  --pos: 50% 21%;
+body[data-scene="biometrics"] {
+  --pos: 64% 46%;
 }
-body[data-scene="talks"] {
-  --pos: 32% 42%;
+body[data-scene="maritime"] {
+  --pos: 57% 56%;
 }
-body[data-scene="teaching"] {
-  --pos: 50% 22%;
+body[data-scene="physical"] {
+  --pos: 78% 66%;
+}
+@media (max-width: 900px) {
+  body[data-scene="physical"] {
+    --pos: 52% 45%;
+  }
 }
 h1 {
   font-size: clamp(46px, 4.8vw, 84px);
